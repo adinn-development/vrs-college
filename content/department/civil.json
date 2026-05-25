@@ -1,0 +1,241 @@
+{
+    "data":{
+        "hero":{
+            "title_cursive":"Department of",
+            "title_bold":"Civil Engineering",
+            "description":"The Department of Civil Engineering was established in 2004 with an initial intake of 33 students. The current sanctioned intake has been enhanced to 60 from the academic year 2023–24. Since its inception, the department has produced approximately 350 graduates who have progressed with strong technical competence and professional preparedness."
+        },
+        "profile":{
+            "title_cursive":"Department",
+            "title_bold":"Profile",
+            "description":"The department is committed to fostering the instructional, analytical, and communication skills of aspiring civil engineers. To support effective teaching and learning, the department is well-equipped with smart classrooms, state-of-the-art laboratories, a dedicated department library, computer facilities, Wi-Fi connectivity, and a seminar hall. These resources ensure a conducive environment for academic excellence, research, and holistic student development.",
+            "img":"civil/civil.webp"
+        },
+        "hod":[
+            {
+        "img":"img/department/civil/hod-civil.png",
+        "name":"Dr. A. Jayaranjini, M.E., Ph.D.",
+        "role":"Head of Department",
+        "contact":"contact@vrscet.com"
+    }
+        ],
+        "facilities":{
+            "title_cursive":"Department",
+            "title_bold":"Facilities",
+            "description": "Beyond theoretical learning, the curriculum emphasizes experiential training through a wide range of well-equipped laboratories. Students engage in practical work across facilities such as the Survey Lab, Strength of Materials Lab, Hydraulics Lab, Communication Skills Lab, Concrete and Highway Engineering Lab, Soil Mechanics Lab, Environmental Engineering Lab, and CAD & Drafting Lab. Additional modules, including Environmental and Irrigation Engineering Drawing and the mandatory Survey Camp, provide students with valuable real-world insights and hands-on competence.",
+            "img":[
+            "mech/lab1.jpg",
+                "mech/lab2.jpg",
+                "mech/lab3.jpeg",
+                "mech/lab4.jpeg",
+                "mech/lab5.jpeg",
+                "mech/lab6.jpeg",
+                "mech/lab7.jpeg",
+                "mech/lab1.jpg"
+
+            ]
+        },
+        "general_content":{
+            "sections":[
+                {
+                    "title":"ABOUT FACULTY",
+                    "description":"The department is strengthened by a distinguished team of highly qualified and experienced faculty members who consistently uphold exceptional standards in teaching, research, and professional service. Their expertise encompasses a wide spectrum of civil engineering disciplines, including Structural Engineering, Construction Engineering and Management, Environmental and Transportation Engineering, Advanced Construction Technologies, and Water Resources Engineering. The faculty play an active role in scholarly advancement by authoring academic books, presenting their work at national and international conferences, and publishing research findings in reputable, peer-reviewed journals."
+                },
+                {
+                    "title":"DEPARTMENT LIBRARY",
+                    "description":"The Department is well-equipped with a substantial collection of books, providing valuable reference resources for both students and faculty members."
+                },
+                {
+                    "title":"COUNSELING",
+                    "description":"The department places strong emphasis on monitoring student attendance and academic progress, overseen by class advisors and class counselors. Detailed track records are maintained to ensure consistent follow-up and timely intervention. During University Examinations, students requiring additional academic assistance receive personalized counseling from faculty members. In appreciation of their dedicated efforts, staff who demonstrate exceptional counseling proficiency are rewarded with cash prizes during the annual day ceremony."
+                },
+                {
+                    "title":"UNIVERSITY RANKS",
+                    "description":"Our department students had proved their potential and succeeded with Anna University ranks, such as 3rd [Ms.Gnana Jency- Reg. No. 42104103305], 6th [Ms.S.N.Thameemunizsa – Reg. No. 42104103006] ranks in 2008 and 46th [Ms.K.Deepika] rank in 2018."
+                },
+                {
+                    "title":"ASSOCIATION ACTIVITIES",
+                    "description":"Our department has its own association with all staff and students as its members. A good number of guest lectures and co-curricular activities are being arranged with eminent and learned personalities as resource persons from various industries. The students are motivated to participate in all kinds of technical events in our college and other technical institutions. The winners of the events are appreciated with rewards by the management."
+                },
+                {
+                    "title":"MEMORANDUM OF UNDERSTANDING (MoU) WITH INDUSTRIES",
+                    "description":"The Department has signed MOU with Aran Dream Construction, Villupuram and Anand Constrcution, Kallakurichi to provide industrial visits, in -plant training and placement assistance to the final year students."
+                },
+                 {
+                    "title":"ADD-ON COURSES",
+                    "description":"The institution provides an array of career-focused programmes designed to strengthen students’ domain knowledge and improve their employability. As part of these initiatives, specialized add-on courses are offered to Civil Engineering students, including STAAD Pro, Revit, ArchiCAD, and CADD. These courses are delivered through industry partnerships with IPMCS Pvt. Ltd., Chennai, and the CADD Centre, Villupuram."
+                },
+                   {
+                    "title":"SOFT SKILL",
+                    "description":"Soft skills play a vital role in an individual’s contribution to the success of any organization. Industries, particularly those involving direct customer interaction, achieve greater effectiveness when their workforce is equipped with these essential competencies. Consequently, employers increasingly seek candidates who possess strong soft skills in addition to technical qualifications."
+                },
+                 {
+                    "title":"IN- PLANT TRAINING",
+                    "description":"The students are also encouraged to undergo in-plant training in any one of the reputed organization during semester holidays to have an industry related experience. OM Sakthi Construction,Villupuram. Sun Builders,Panruti, etc... "
+                },
+                 {
+                    "title":"ANNUAL DAY",
+                    "description":"The Annual Day serves as a platform for students to showcase their creativity and imagination through various performances and activities. The institution celebrates this event every spring, honoring students who excel in academics and sports with cash awards and mementos. Faculty members are also recognized for their outstanding contributions; those who produce exemplary results in Anna University examinations and research are awarded gold rings as a mark of appreciation."
+                },
+                 {
+                    "title":"PROJECT CONTESTS",
+                    "description":"Project contests offer a platform that integrates learning, training, information exchange, and creative exploration. Each year, the institution organizes a Major Project Contest for final-year students, encouraging them to apply their creativity and technical knowledge to develop innovative solutions with real-world impact."
+                },
+                 {
+                    "title":"INDUSTRIAL VISIT",
+                    "description":"Every year, Industrial Visits are arranged to provide knowledge of an insight regarding internal working of companies. It provides students with an opportunity to learn practically through interaction, working methods and employment practices. The following are the quite few companies, visited for Industrial Visit. V.S & CO., Coimbatore, CADD Tech projects, Trichy, Clear Aqua Technologies Pvt Ltd, Trichy, PrasarBharathi Broadcasting Corporation of India, Kodaikanal, Kodai Dairy Products, Batlangundu, Mayflower Enterprises Pvt. Ltd., Coimbatore, V K Constructions, Telungapalayam, Balamurugan Associates, Coimbatore, Federal House Construction Co-Op Soc Limited, Kerala, Trinity Foundation, Cochin, Good Earth Homes Construction, Kerala, Anglo Cements Industries, Palakkad, Ellowrah Construction, Ooty, Wood Land Builders, Ooty, Paranbikulam Dam, Pollachi, KAP India Tiles, Thirussur, Hiran Architects, Kodaikanal, B Square Constructions, Trissur, Harbour at Cochin and Pechi Dam, BavanaiSagar Dam, G. S Association Building Construction at Munnar, Ravimuruga Constructions and URC Constructions at Coimbatore, Shiva SreeBuilders, Coimbatore, Mary Paints Pvt. Ltd., Coimbatore, Green Plywood Industry, Cochin, V.M Construction, S.P.D Architect & Construction, Coimbatore, Poondi Reservoir, Chennai, Ragavendra Construction, Coimbatore, etc.,"
+                },
+                 {
+                    "title":"PLACEMENT",
+                    "description":"The Institution offers career placements for the students. The college ties up with Reliance Communication, Chennai, Eureka Forbes, Coimbatore, SNY AutotechPvt. Ltd, Chennai, Amar Prakash Developers, Chennai, Springs Structural Engg Pvt. Ltd, Chennai, Star Ready Mix, Chennai, CADD Center, Chennai, KKM Soft (P) Ltd, Chennai, Mascons ECC Pvt. Ltd, Chennai and Enrich Designs, Chennai to provide placement to students."
+                },
+                 {
+                    "title":"AWARD",
+                    "description":" ISTE CHAPTER BEST STUDENT AWARD - Ms. N. Maniyarasi was honored with the ISTE Award 2021 in recognition of her outstanding performance and contributions."
+                }
+            ]
+        },
+        "peo":{
+            "title":"PEO & PO",
+            "subText":"PROGRAMME EDUCATIONAL OBJECTIVES & PROGRAMME OUTCOMES",
+            "description":"The Programme Educational Objectives of the Under Graduate Programme in Civil Engineering are designed to prepare graduates for successful professional careers, higher education and responsible contribution to infrastructure development and society.",
+            "PEOS":{
+                "title":"PROGRAMME EDUCATIONAL OBJECTIVES [PEOS]",
+                "description":"The educational objectives of UG program in Civil Engineering are:",
+                "list":[
+                    {
+                        "title":"P1: PREPARATION",
+                        "description":"To provide a strong foundation in mathematics, basic sciences and civil engineering fundamentals required to analyze and solve complex civil engineering problems."
+                    },
+                    {
+                        "title":"P2: CORE COMPETANCE",
+                        "description":"To impart in-depth knowledge and practical skills in structural engineering, geotechnical engineering, transportation engineering, environmental engineering, water resources engineering and construction engineering."
+                    },
+                    {
+                        "title":"P3: DESIGN AND DEVELOPMENT",
+                        "description":"To enable graduates to plan, analyze and design safe, economical and sustainable civil engineering structures and systems using modern engineering tools and standards."
+                    },
+                    {
+                        "title":"P4: PROFESSIONAL PRACTICE",
+                        "description":"To prepare graduates for successful professional careers in construction, consultancy and public sectors with strong problem-solving ability, teamwork, communication and project management skills."
+                    },
+                    {
+                        "title":"P5: ETHICS AND SOCIAL RESPONSIBILITY",
+                        "description":"To inculcate professional ethics, integrity and social responsibility, and to understand safety, legal, environmental and societal issues related to civil engineering practices."
+                    },
+                    {
+                        "title":"P6:  LIFELONG LEARNING",
+                        "description":"To encourage graduates to develop innovative and sustainable solutions in infrastructure development, environmental protection and smart city concepts."
+                    },
+                    {
+                        "title":"P7:  INNOVATION AND ENTREPRENEURSHIP",
+                        "description":"To encourage graduates to develop innovative thinking and entrepreneurial skills for creating startups, products and sustainable technological solutions."
+                    }
+                ]
+            },
+            "POS":{
+                "title":"PROGRAMME OUTCOMES (POS)",
+                "description":"The outcomes of departments are that the students after successful completion of the course will acquire:",
+                "list":[
+                    "Apply knowledge of mathematics, science and civil engineering fundamentals to solve complex engineering problems.",
+                    "Identify, formulate and solve civil engineering problems using appropriate methodologies and techniques.",
+                    "Plan, analyze and design civil engineering structures and systems that meet specified requirements.",
+                    "Conduct investigations of complex problems using research-based knowledge, experimentation and data analysis.",
+                    "Use modern civil engineering tools, software and equipment effectively with an understanding of their limitations.",
+                    "Apply reasoning to assess societal, health, safety, legal and environmental issues related to civil engineering practice.",
+                    "Understand the impact of civil engineering solutions on society and the environment, and the need for sustainable development.",
+                    "Apply professional ethics, integrity and responsibilities in civil engineering practice.",
+                    "Function effectively as an individual and as a member or leader of multidisciplinary teams.",
+                    "Communicate effectively with the engineering community and society through reports, drawings, documentation and presentations.",
+                    "Demonstrate knowledge of engineering management principles in construction and infrastructure projects.",
+                    "Apply project management techniques for planning, execution and completion of civil engineering projects.",
+                     "Engage in independent and lifelong learning to keep pace with technological advancements.",
+                      "Adapt to emerging technologies such as smart infrastructure, green buildings, GIS and BIM.",
+                    "Contribute to innovation, research and entrepreneurship in the field of civil engineering."
+                ]
+            }
+        },
+        "faculty":{
+            "title_cursive":"Faculty",
+            "title_bold":"Details",
+            "faculty_details":[
+                {
+                    "name":"Murali, M.Tech.",
+                    "role":"Assistant Professor",
+                    "img":"civil/a-civil.png"
+                },
+                {
+                    "name":"Adamghani, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/b-civil.png"
+                },
+                {
+                    "name":"Padma, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/c-civil.png"
+                },
+                {
+                    "name":"Ilakyalakshmi, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/d-civil.png"
+                },
+                {
+                    "name":"Sudaroli, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/e-civil.png"
+                },
+                {
+                    "name":"Jayanthi, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/g-civil.png"
+                },
+                {
+                    "name":"Nandhitha, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/h-civil.png"
+                },
+                 {
+                    "name":"Rajeshwari, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"civil/f-civil.png"
+                }
+            ]
+        },
+        "achievements":{
+            "title_cursive":"Our",
+            "title_bold":"Achievements",
+            "achievements_details":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ]
+        }
+    }
+}

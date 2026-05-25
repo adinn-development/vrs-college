@@ -1,0 +1,130 @@
+{
+    "Navbar":{
+        "NavLinks":[
+            {
+                "name":"Home",
+                "subNav":[],
+                "url":"/home"
+            },
+            {
+                "name":"About Us",
+              "subNav": [
+                {
+                  "name": "Chariperson Message",
+                  "url": "/about?id=1#message"
+                },
+                {
+                  "name": "Director Message",
+                  "url": "/about?id=7#message"
+                },
+                {
+                  "name": "Chairman Message",
+                  "url": "/about?id=2#message"
+                },
+                {
+                  "name": "Principal Message",
+                  "url": "/about?id=3#message"
+                },
+                {
+                  "name": "Vice Principal Message",
+                  "url": "/about?id=4#message"
+                },
+                {
+                  "name": "Dean Message",
+                  "url": "/about?id=8#message"
+                },
+                {
+                  "name": "Vision Mission",
+                  "url": "/about?id=5#message"
+                },
+                {
+                  "name": "Core Values",
+                  "url": "/about?id=6#message"
+                }
+              ]
+            },
+            {
+                "name":"Placement",
+                "subNav":[],
+                "url":"/placement"
+            },
+            {
+                "name":"Alumni Corner",
+                "subNav":[],
+                "url":"/alumni"
+            },
+            {
+                "name":"Departments",
+                "subNav":[],
+                "url":"/departments"
+            },
+			{
+                "name":"Facilities",
+                "subNav":[
+                    {
+                        "name": "Mandatory Disclosure",
+                        "url": "/files/MANDATORY_DISCLOSURE.pdf"
+                    },
+                    {
+                        "name": "Swayam Courses",
+                        "url": "https://swayam.gov.in/"
+                    },
+                    {
+                        "name": "Library",
+                        "url": "/files/lib1.pdf"
+                    },
+                    {
+                        "name": "National Journals",
+                        "url": "/files/lib2.pdf"
+                    }
+
+				]	
+			},
+            {
+                "name":"Academics",
+                "subNav":[
+                    {
+                        "name": "Online Grievances",
+                        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfTyd5o-VI3GQvz8Xkcv8j9fW3ggFP1Kgj0SBTx2BVmiHv8vw/viewform"
+                    },
+                    {
+                        "name": "Student Grievances",
+                        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfTyd5o-VI3GQvz8Xkcv8j9fW3ggFP1Kgj0SBTx2BVmiHv8vw/viewform"
+                    },
+                    {
+                        "name": "Internal Committee",
+                        "url": "/files/internal.pdf"
+                    },
+                    {
+                        "name": "SC ST Committee",
+                        "url": "/files/SC_ST.pdf"
+                    },
+                    {
+                        "name": "Anti Ragging",
+                        "url": "/files/Anti_Ragging.pdf"
+                    },
+                    {
+                        "name": "Grievances Redressal Committee",
+                        "url": "/files/Redressal.pdf"
+                    },
+                    {
+                        "name": "IQAC",
+                        "url": "/files/IQAC.pdf"
+                    },
+                    {
+                        "name": "NIRF",
+                        "url": "/files/NIRF.pdf"
+                    },
+                    {
+                        "name": "EDC Cell",
+                        "url": "/files/EDC.pdf"
+                    }
+                ]
+            }
+        ],
+        "cta":{
+            "name":"Admission 2026",
+            "url":"/admission"
+        }
+    }
+}

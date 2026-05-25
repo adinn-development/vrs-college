@@ -1,0 +1,256 @@
+{
+    "data":{
+        "hero":{
+            "title_cursive":"Department of",
+            "title_bold":" Electronics and Communication Engineering",
+            "description":"The Department of  Electronics and Communication Engineering was established in the year 1994-1995. We prepare the students to exhibit competency in applying comprehensive knowledge pertaining to designing, developing, and maintaining electronic devices, circuits, and systems for communication, from smartphones and IoT to satellites and robotics, blending electrical, electronics, and computer science principles. ECE professionals work with microprocessors, signal processing, telecommunications, and embedded systems, making it crucial for modern technology."
+        },
+        "profile":{
+            "title_cursive":"Department",
+            "title_bold":"Profile",
+            "description":"The Department of Electronics and Communication Engineering is committed to developing disciplined, skilled, and industry-ready professionals. Supported by experienced teaching and non-teaching staff, the department delivers strong technical knowledge and hands-on practical training. It organizes national-level symposiums, faculty development programmes, guest lectures, seminars, workshops, skill training sessions, and industrial visits to enhance student learning. The department focuses on strengthening core subject understanding and providing exposure to the latest and emerging technologies.",
+            "img":"ece/ece.jpg"
+        },
+        "hod":[
+            {
+        "img":"img/department/ece/hod-ece.png",
+        "name":"Mr. G. Sadiq Basha, M.Tech.,(Ph.D.)",
+        "role":"Head of Department",
+        "contact":"contact@vrscet.com"
+    }
+        ],
+        "facilities":{
+            "title_cursive":"Department",
+            "title_bold":"Facilities",
+            "description": "The department features modern, well-equipped laboratories and excellent infrastructure. Students gain broad exposure and practical hands-on experience using advanced equipment during their lab sessions. A backup power generator is available on campus to ensure uninterrupted lab work during power outages. These facilities collectively create a productive and supportive learning environment for all students.",
+            "img":[
+                "mech/lab1.jpg",
+                "mech/lab2.jpg",
+                "mech/lab3.jpeg",
+                "mech/lab4.jpeg",
+                "mech/lab5.jpeg",
+                "mech/lab6.jpeg",
+                "mech/lab7.jpeg",
+                "mech/lab1.jpg"
+
+            ]
+        },
+        "general_content":{
+            "sections":[
+                {
+                    "title":"ABOUT FACULTY",
+                    "description":"The department is supported by well-experienced and highly qualified faculty members, including doctorates and several staff pursuing their Ph.D. degrees. The faculty continuously enhance their knowledge through Faculty Development Programmes, workshops, and research activities. Many have published papers in reputed journals, contributed book chapters, and actively participate in national and international conferences. They are committed to student-centric teaching, offering personal counselling, mentoring, and hands-on training to ensure the overall academic and professional growth of the students."
+                },
+                {
+                    "title":"DEPARTMENT LIBRARY",
+                    "description":"The Department Library houses 319 volumes covering 30 diverse subjects, including Electromagnetic Fields, Signals and Systems, Image Processing, Networks, Radar and Satellite Communication, Microwave and Optical Communication, Wireless Communication, VLSI, Basic and Integrated Electronics, and Analog and Digital Communication. In addition, UG project reports of the ECE department are preserved for student reference. Course files for all theory subjects and compact discs containing video lectures by eminent professors are also available. Books are issued to both faculty members and students from all departments."
+                },
+                {
+                    "title":"COUNSELING",
+                    "description":"Students counselling is offered to students through designated faculty counsellors, with each staff member mentoring around 20 students. The counsellors regularly monitor academic performance, support attendance improvement, motivate students to participate in inter-college events, and guide them in placement activities. Special counselling is also provided for arrear students during university examinations to help them achieve better results."
+                },
+                {
+                    "title":"UNIVERSITY RANKS",
+                    "description":"Vajenthura Microwave Products, Chengalpet ,  National Small Industries Corporation, Chennai,  Embedded Caliber Technologies, Coimbatore,  4D Research Lab, Chennai,  Caliber Embedded Technologies India Pvt. Ltd., Salem,  LIVE WIRE, Villupuram,  Skillpoint Learning Services, Erode. Nexus Automation Solutions, Villupuram,  MJ Tech Solutions, Coimbatore,  Rubicon, Chennai. Ms. N. Pavithra (8th Rank). Ms. S. P. Priyadharani (19th Rank). Ms. Hemavathy (36th Rank). Ms. Kalaiselvi (41st Rank)."
+                },
+                {
+                    "title":"ASSOCIATION ACTIVITIES",
+                    "description":"The department has committed and competent teachers who work tirelessly for the betterment of the rural student community. To enhance students’ knowledge and skills, the department regularly organizes seminars sponsored by CSIR, TNSCST, Anna University, ISTE, IIC, and other organizations, as well as self-sponsored workshops and student symposiums. In addition, hands-on training programmes are conducted to equip students with practical exposure to emerging technologies."
+                },
+                {
+                    "title":"MEMORANDUM OF UNDERSTANDING (MoU) WITH INDUSTRIES",
+                    "description":"Vajenthura Microwave Products, Chengalpet ,  National Small Industries Corporation, Chennai,  Embedded Caliber Technologies, Coimbatore,  4D Research Lab, Chennai,  Caliber Embedded Technologies India Pvt. Ltd., Salem,  LIVE WIRE, Villupuram,  Skillpoint Learning Services, Erode. Nexus Automation Solutions, Villupuram,  MJ Tech Solutions, Coimbatore,  Rubicon, Chennai."
+                },
+                 {
+                    "title":"SOFT SKILL ",
+                    "description":"Soft skill training focuses on developing the personality, attitude, and behavioural traits essential for students’ career readiness. These skills play a vital role in securing a suitable job, sustaining it, and progressing in one’s profession. Our students benefit greatly from the dedicated efforts of well-trained soft skills instructors who guide them toward overall professional growth."
+                },
+                 {
+                    "title":"ADD-ON COURSES ",
+                    "description":"Students enhance their knowledge in specialized areas through the valuable add-on courses offered by our institution. These courses provide an excellent platform for career growth and help students apply their technical skills to secure good placements. Programmes such as Internet of Things, Artificial Intelligence, VLSI Design, Embedded Systems, and Networking are offered to final-year and pre-final-year students, opening up wide opportunities in various industries as well as in self-employment."
+                },
+                 {
+                    "title":"IN- PLANT TRAINING",
+                    "description":"Students attend in-plant training every semester to gain hands-on industry exposure and practical experience. These programmes help them understand real-time practices in domains such as PCB Design, IoT, Embedded Systems, and C & Python Programming. This continuous learning process enhances their technical competence and prepares them for strong career opportunities."
+                },
+                 {
+                    "title":"ANNUAL DAY",
+                    "description":"Annual Day is celebrated with great enthusiasm in the presence of reputed chief guests who inspire and motivate our students. During the event, students are recognized for their achievements in academics, sports, and various competitions. Sports winners and participants receive appreciation, and those who secure prizes in external events are awarded 50% of the prize amount. Financial assistance is also provided to economically weaker students to support their education."
+                },
+                 {
+                    "title":"PROJECT CONTESTS",
+                    "description":"The college and department encourage final-year students to carry out their projects in reputed Government and industry-based organizations such as National Small Industries Corporation (NSIC), Chennai, Caliber Embedded Technologies India Pvt. Ltd., Salem, and Telecommunications Consultants India Limited – IT (TCIL-IT), Puducherry. This initiative helps students strengthen the connection between theoretical concepts and practical applications while exploring various career pathways. The department also motivates students to apply for funding and present their innovations in project competitions such as the TNSCST Student Project Scheme, Science City competitions, etc."
+                },
+                 {
+                    "title":"INDUSTRIAL VISIT",
+                    "description":"Industrial visits are arranged every year in order to impart the knowledge out-of-the box teaching and to focus on day-to-day functions of the industries like ISRO – Bangalore, Radio Astronomy Centre – Ooty to understand its operational issues."
+                },
+                 {
+                    "title":"PLACEMENT",
+                    "description":"The department plays a vital role in shaping students’ futures and serves as an essential pillar of the institution. Graduates from our department have become successful professional engineers and are employed in both core and software companies, including Hexaware Technologies, Cognizant Technology Solutions (CTS), Aircel India Private Limited, Wipro, Tata Consultancy Services (TCS), HCL Technologies, GESCO Healthcare and ZF Wabco, Chennai, TVS Sundaram Fasteners Limited Autolee Division, Chennai. These achievements reflect the strong technical foundation and continuous support provided to students throughout their academic journey."
+                },
+                 {
+                    "title":"STUDENT’S ENRICHMENT PROGRAMMES",
+                    "description":"The department encourages active student participation in national and international conferences, project expos, symposium events such as paper presentations, technical and non-technical competitions, technical hackathons, and various sports events. This involvement helps students enhance their skills, showcase their talents, and gain wider exposure beyond the classroom."
+                }
+            ]
+        },
+        "peo":{
+            "title":"PEO & PO",
+            "subText":"PROGRAMME EDUCATIONAL OBJECTIVES & PROGRAMME OUTCOMES",
+            "description":"The Programme Educational Objectives of the Under Graduate Programme in Electronics and Communication Engineering are designed to prepare graduates for successful professional careers, higher education and effective contribution to the electronics and communication industry and society.",
+            "PEOS":{
+                "title":"PROGRAMME EDUCATIONAL OBJECTIVES [PEOS]",
+                "description":"The educational objectives of UG program in  Electronics and Communication Engineering are:",
+                "list":[
+                    {
+                        "title":"P1: PREPARATION",
+                        "description":"To provide a strong foundation in mathematics, basic sciences and electronics engineering fundamentals required to analyze and solve complex electronics and communication engineering problems."
+                    },
+                    {
+                        "title":"P2: CORE COMPETANCE",
+                        "description":"To impart in-depth knowledge and practical skills in electronic devices and circuits, analog and digital electronics, communication systems, signal processing, microprocessors, embedded systems and VLSI."
+                    },
+                    {
+                        "title":"P3: SYSTEM ANALYSIS AND DESIGN",
+                        "description":"To enable graduates to analyze, design and implement electronic and communication systems using appropriate engineering principles, tools and modern technologies."
+                    },
+                    {
+                        "title":"P4: PROFESSIONAL PRACTICE",
+                        "description":"To prepare graduates for successful professional careers in electronics, communication, networking and allied industries with strong problem-solving ability, teamwork, communication and project management skills."
+                    },
+                    {
+                        "title":"P5: ETHICS AND SOCIAL RESPONSIBILITY",
+                        "description":"To inculcate professional ethics, integrity and social responsibility, and to understand safety, legal, societal and environmental issues related to electronics and communication engineering practices."
+                    },
+                    {
+                        "title":"P6:  LIFELONG LEARNING",
+                        "description":"To motivate graduates to pursue higher studies, certifications, research and lifelong learning to adapt to rapid technological advancements."
+                    },
+                    {
+                        "title":"P7:  INNOVATION AND ENTREPRENEURSHIP",
+                        "description":"To encourage graduates to develop innovative thinking and entrepreneurial skills for creating electronic products, communication solutions and technology-driven startups."
+                    }
+                ]
+            },
+            "POS":{
+                "title":"PROGRAMME OUTCOMES (POS)",
+                "description":"The outcomes of departments are that the students after successful completion of the course will acquire:",
+                "list":[
+                    "Apply knowledge of mathematics, science and electronics engineering fundamentals to solve complex engineering problems.",
+                    "Identify, formulate and solve electronics and communication engineering problems using appropriate methodologies and techniques.",
+                    "Design, develop and evaluate electronic circuits, communication systems and embedded solutions to meet specified requirements.",
+                    "Conduct investigations of complex problems using research-based knowledge, experimentation and data analysis.",
+                    "Use modern electronics and communication engineering tools, software and equipment effectively with an understanding of their limitations.",
+                    "Apply reasoning to assess societal, health, safety, legal and environmental issues related to electronics and communication engineering practice.",
+                    "Understand the impact of electronics and communication solutions on society and the environment, and the need for sustainable development.",
+                    "Apply professional ethics, integrity and responsibilities in electronics and communication engineering practice.",
+                    "Function effectively as an individual and as a member or leader of multidisciplinary teams.",
+                    "Communicate effectively with the engineering community and society through reports, documentation and presentations.",
+                    "Demonstrate knowledge of engineering management principles in electronics and communication projects.",
+                    "Apply project management techniques for planning, execution and completion of electronics and communication projects.",
+                     "Engage in independent and lifelong learning to keep pace with technological changes.",
+                      "Adapt to emerging technologies such as 5G/6G communication, IoT, AI-enabled systems and VLSI advancements.",
+                    "Contribute to innovation, research and entrepreneurship in the field of electronics and communication engineering."
+                ]
+            }
+        },
+        "faculty":{
+            "title_cursive":"Faculty",
+            "title_bold":"Details",
+            "faculty_details":[
+                {
+                    "name":"Gandhimathi, M.Tech.",
+                    "role":"Professor",
+                    "img":"ece/b1.png"
+                },
+                {
+                    "name":"Sujatha, M.E.",
+                    "role":"Professor",
+                    "img":"ece/b2.png"
+                },
+                {
+                    "name":"Parthiban, M.Tech., (Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"ece/b3.png"
+                },
+                {
+                    "name":"Priyadharshini, M.E., (Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"ece/b4.png"
+                },
+                {
+                    "name":"Indumathi, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"ece/b5.png"
+                },
+                {
+                    "name":"Rajendran, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"ece/b6.png"
+                },
+                {
+                    "name":"Yamuna, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"ece/b7.png"
+                },
+                 {
+                    "name":"Kalpana, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"ece/b8.png"
+                },
+                 {
+                    "name":"Arul Nancy, M.E., (Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"ece/b9.png"
+                },
+                 {
+                    "name":"Jeevitha, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"ece/b10.png"
+                },
+                 {
+                    "name":"Keerthiga, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"ece/b11.png"
+                }
+            ]
+        },
+        "achievements":{
+            "title_cursive":"Our",
+            "title_bold":"Achievements",
+            "achievements_details":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ]
+        }
+    }
+}

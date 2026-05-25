@@ -1,0 +1,48 @@
+{
+    "departments":[
+        {
+            "query":"mech",
+            "title": "Department of Mech",
+            "icon":"mech.png",
+            "json":"mech.json"
+        },
+        {
+            "query":"cse",
+            "title": "Department of CSE",
+            "icon":"cse.png",
+            "json":"cse.json"
+        },
+        {
+            "query":"civil",
+            "title": "Department of Civil",
+            "icon":"civil.png",
+            "json":"civil.json"
+        },
+        {
+            "query":"ece",
+            "title": "Department of ECE",
+            "icon":"ece.png",
+            "json":"ece.json"
+        },
+        {
+            "query":"eee",
+            "title": "Department of EEE",
+            "icon":"eee.png",
+            "json":"eee.json"
+        },
+        {
+            "query":"it",
+            "title": "Department of IT",
+            "icon":"it.svg",
+            "json":"it.json"
+        },
+       
+        {
+            "query":"s&h",
+            "title": "Department of S & H",
+            "icon":"sh.svg",
+            "json":"s&h.json"
+        }
+       
+    ]
+}

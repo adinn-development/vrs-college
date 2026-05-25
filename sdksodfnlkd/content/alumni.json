@@ -1,0 +1,109 @@
+{
+    "data":{
+        "alumni_heading":{
+        "title_cursive": "Proud",
+        "title_bold": "Alumni",
+        "description":"Placement cell strives hard with confidence to develop employability skills of the students by all means. It starts to provide soft skill training to students from first year of their course. It helps /guides the students to know their own field of specialization or career domain by conducting interactive career guidance programmes. Further, it organizes add on skill development programmes to improve their knowledge in their respective domains and to transform them as industry ready professionals. It has been providing 24 X 7 online soft skill test facilities to all students, to groom their soft skill capabilities."
+    },
+    "alumni_grid":[
+        {
+            "name": "Madhan Kumar",
+            "role": "Senior Technology Educational Analyst",
+            "company": "Accenture",
+            "batch": "2018",
+            "imageUrl": "img/alumni/proud_alumni/madhan-accenture.jpeg",
+            "color": "#4285F4"
+        },
+        {
+            "name": "Vigneshwaran",
+            "role": "Technical Head",
+            "company": "Zoho",
+            "batch": "2019",
+            "imageUrl": "img/alumni/proud_alumni/vigneshwaran-zoho.jpeg",
+            "color": "#00A4EF"
+        },
+        {
+            "name": "Prabu Mathivanan",
+            "role": "Senior Consultant ( Cyber Security )",
+            "company": "Infosys",
+            "batch": "2020",
+            "imageUrl": "img/alumni/proud_alumni/prabu-infosys.jpeg",
+            "color": "#FF2D55"
+        },
+        {
+            "name": "Seenu",
+            "role": "Manager",
+            "company": "Adani Groups",
+            "batch": "2017",
+            "imageUrl": "img/alumni/proud_alumni/seenu-adani.jpeg",
+            "color": "#E50914"
+        },
+        {
+            "name": "Gowtham",
+            "role": "Technical Architect",
+            "company": "ADAS",
+            "batch": "2021",
+            "imageUrl": "img/alumni/proud_alumni/gowtham-adas.jpeg",
+            "color": "#1DB954"
+        },
+        {
+            "name": "Ramanan",
+            "role": "Software Engineer",
+            "company": "National Cyber Security Center",
+            "batch": "2016",
+            "imageUrl": "img/alumni/proud_alumni/ramanan-ncs.jpg",
+            "color": "#FF9900"
+        }
+    ],
+    "alumni_testimonial": [
+        {
+            "name": "Madhan Kumar",
+            "batch": "2018",
+            "role": "Senior Technology Educational Analyst",
+            "company": "Accenture",
+            "statement": "The education and mentorship I received here shaped my entire career. The practical approach to learning and the supportive community gave me the confidence to pursue my dreams in tech.",
+            "imageUrl": "img/alumni/proud_alumni/madhan-accenture.jpeg"
+        },
+        {
+            "name": "Vigneshwaran",
+            "batch": "2019",
+            "role": "Technical Head",
+            "company": "Zoho",
+            "statement": "This institution taught me not just technical skills, but how to think critically and solve complex problems. The friendships and connections I made here continue to be invaluable in my professional journey.",
+            "imageUrl": "img/alumni/proud_alumni/vigneshwaran-zoho.jpeg"
+        },
+        {
+            "name": "Prabu Mathivanan",
+            "batch": "2020",
+            "role": "Senior Consultant ( Cyber Security )",
+            "company": "Infosys",
+            "statement": "The creative freedom and innovative environment here allowed me to discover my passion for design. The faculty went above and beyond to nurture my talents and push me to excel.",
+            "imageUrl": "img/alumni/proud_alumni/prabu-infosys.jpeg"
+        },
+        {
+            "name": "Seenu",
+            "batch": "2017",
+            "role": "Manager",
+            "company": "Adani Groups",
+            "statement": "The rigorous curriculum and hands-on projects prepared me exceptionally well for the challenges of the real world. I am grateful for the strong foundation in both theory and practice.",
+            "imageUrl": "img/alumni/proud_alumni/seenu-adani.jpeg"
+        },
+        {
+            "name": "Gowtham",
+            "batch": "2021",
+            "role": "Technical Architect",
+            "company": "ADAS",
+            "statement": "The collaborative learning environment and cutting-edge resources here were instrumental in my growth as a developer. I learned the importance of teamwork and continuous learning.",
+            "imageUrl": "img/alumni/proud_alumni/gowtham-adas.jpeg"
+        },
+        {
+            "name": "Ramanan",
+            "batch": "2016",
+            "role": "Software Engineer",
+            "company": "National Cyber Security Center",
+            "statement": "My time here was transformative. The emphasis on practical skills and industry connections helped me land my dream job. I am proud to be an alumnus of this incredible institution.",
+            "imageUrl": "img/alumni/proud_alumni/ramanan-ncs.jpg"
+        }
+    ]
+    }
+}

@@ -1,0 +1,188 @@
+{
+    "footer":{
+        "socials":{
+            "twitter":"",
+            "linkedin":"",
+            "facebook":"",
+            "instagram":"",
+            "youtube":"",
+            "colDetails":"V.R.S College of Engineering and Technology was established in the year 1994 under the aegis of S.P.S. Educational trust.",
+            "copy":"Copyright © 2025 <br><b>VRS College of Engineering</b>"
+        },
+        "links":[
+            [
+                {
+                    "type":"heading",
+                    "name":"About Us"
+                },
+                {
+                    "type":"link",
+                    "name":"History",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Vision & Mission",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Core Values",
+                    "url":""
+                },
+              {
+                "type": "link",
+                "name": "Chairperson Message",
+                "url": "/about?id=1#message"
+              },
+                {
+                    "type":"link",
+                    "name":"Principal Message",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Governing Council",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Academic Council",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Awards and Achievements",
+                    "url":""
+                }
+            ],
+            [
+                {
+                    "type":"heading",
+                    "name":"Academic"
+                },
+                {
+                    "type":"link",
+                    "name":"Department of ECE",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Department of CSE",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Department of Civil",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Department of Mech",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Department of IT",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Department of EEE",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Department of Science & Humanities",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"M.E Embedded Systems & Technology",
+                    "url":""
+                }
+            ],
+            [
+                {
+                    "type":"heading",
+                    "name":"Placement"
+                },
+                {
+                    "type":"link",
+                    "name":"Placement Cell",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Recruiters",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Industry Institute Interaction",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Placement Details",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Placement Gallery",
+                    "url":""
+                },
+                {
+                    "type":"heading",
+                    "name":"Research"
+                },
+                {
+                    "type":"link",
+                    "name":"Objectives of R&D",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"R&D committee",
+                    "url":""
+                }
+            ],
+            [
+                {
+                    "type":"heading",
+                    "name":"Alumni"
+                },
+                {
+                    "type":"link",
+                    "name":"Alumni Association",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Alumni Meet",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"OUR PROUD ALUMNI",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Registration",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Faceboook Link",
+                    "url":""
+                },
+                {
+                    "type":"link",
+                    "name":"Newsletters",
+                    "url":""
+                }
+            ]
+        ]
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/admissionopenings2026/**", "destination": "/admissionopenings2026/index.html" },
+    { "source": "**", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+    "data":{
+        "hero":{
+            "title_cursive":"Department of",
+            "title_bold":"Science and Humanities",
+            "description":"The Department of Science and Humanities was established in the academic year 1994-95 by offering the courses in Mechanical Engineering, Electronics & Communication Engineering and Computer Science & Engineering with the intake of 60 in each. Now, the department functions with five courses [Mechanical Engineering, Civil Engineering, Electronics & Communication Engineering, Electrical & Electronics Engineering, Computer science & Engineering (2sections) and information technology (2sections)]   and total intake is 420 and ISO 9001:2008 certified. The Department has well-experienced and qualified teaching faculty members having specialization in English, Mathematics, Physics, Chemistry, and Management. All the faculties have been trained by WIPRO to follow “Mission-10X innovative teaching methodologies” for educating the students."
+        },
+        "profile":{
+            "title_cursive":"Department",
+            "title_bold":"Profile",
+            "description":"The Department of Science and Humanities (S&H) is crucial in influencing the educational experience of students. They offer fundamental information in subjects such as Mathematics, Physics, Chemistry, and English to create an exceptional academic environment appropriate to success in an increasingly complicated and technological world. The department integrates academic courses with engineering applications, promoting interdisciplinary learning and equipping students for the intricacies of contemporary engineering tasks. It organizes national symposiums, faculty development programs, guest lectures, seminars, workshops, and skill-based training to boost student achievement. The study of basic sciences fosters and cultivates problem-solving abilities, critical thinking, creative thinking, and ethical issues among students. Conceptual learning is acquired through mini-projects, assignments, and multiple-choice questions. Extra-curricular activities are promoted through numerous clubs, such as the Cultural Club, Math Club, Coding Club, Science Club, and Language Club.",
+            "img":"s&h/sh.jpg"
+        },
+        "hod":[
+            {
+        "img":"img/department/s&h/hod-s&h.png",
+        "name":"Mrs. C. Leena, M.Tech.",
+        "role":"Head of Department",
+        "contact":"contact@vrscet.com"
+    }
+        ],
+        "facilities":{
+            "title_cursive":"Department",
+            "title_bold":"Facilities",
+            "description": "The department has well equipped Physics, Chemistry, Computer and Communication and Soft Skills laboratories. Computer and Communication lab have been upgraded with new softwares to help the students to improve their language proficiency and keep in track with the new technologies. The department provides wireless high speed internet and network connections for the students to access internet at anytime inside the college and keep in pace academic and research work. The library of the department has a wide variety of books. ",
+            "img":[
+                "mech/lab1.jpg",
+                "mech/lab2.jpg",
+                "mech/lab3.jpeg",
+                "mech/lab4.jpeg",
+                "mech/lab5.jpeg",
+                "mech/lab6.jpeg",
+                "mech/lab7.jpeg",
+                "mech/lab1.jpg"
+
+            ]
+        },
+        "general_content":{
+            "sections":[
+                {
+                    "title":"ABOUT FACULTY",
+                    "description":"The department has been strengthened by highly experienced and qualified faculty members, including those with doctorates and other staff members pursuing Ph.D. degrees. Faculty members are urged to pursue further studies and research. The faculty consistently augments their expertise via Faculty Development Programmes, workshops, and research initiatives. The department promotes staff members to present their research in conferences, guest lectures and in publications. Numerous individuals have authored articles in esteemed publications, book chapters, and engaged in national and international conferences. They are dedicated to student-centered education, providing individualized counseling, mentoring, and practical training to facilitate comprehensive academic and professional development. The department obtained a grant of Rs15,000 from TNSCST to organize the “One Day National Level Workshop on Ramanujam Works” in 2014. Our workers secured first and second places at the zonal level in the annual ISTE Srinivasa Ramanujam Mathematical Competitive Examination."
+                },
+                {
+                    "title":"DEPARTMENT LIBRARY",
+                    "description":"There are 88 books in the Department Library covering five different specialties, including management; technical English, engineering chemistry, engineering physics, and engineering mathematics. Video lectures by reputable faculty members may also be offered on CDs. Books are lent to students and staff members in every department."
+                },
+                {
+                    "title":"COUNSELING",
+                    "description":"Faculty counsellors are assigned to give counseling assistance to students; each staff member mentoring approximately 20 students. The counselors regularly monitor students' academic progress, help increase attendance, motivate them to participate in intercollegiate activities, and offer placement assistance. Students who are behind on their university exams are given additional assistance to help them achieve better scores."
+                },
+                {
+                    "title":"UNIVERSITY TOPPERS APPRECIATION",
+                    "description":"During the annual day celebration, our college honors university toppers to promote and value academic performance. Best-performing students who secure a CGPA above 9.00 in the Anna University Examinations are honored with a gold ring worth ₹7,000 as a token of encouragement. Furthermore, 'All Clear Certificates' are given to students who have succeeded in every subject, recognizing their diligence and commitment to learning."
+                },
+                {
+                    "title":"ASSOCIATION ACTIVITIES",
+                    "description":"Our students achieve university rankings and earn awards in project expos, paper presentations, technical events, hackathons, and athletic competitions, demonstrating their excellence in both academics and extracurricular activities. Our faculty members participate in conferences, publish their research papers, file patents, and attend faculty development programs to broaden their knowledge."
+                },
+                {
+                    "title":"INDUCTION PROGRAM",
+                    "description":"Prior to the start of regular classes, our institution hosts a one-week induction program for freshers. For the purpose of strengthening their foundation, the curriculum emphasizes bridging courses in English and mathematics. The newcomers participate in a variety of competitions to boost their self-esteem, and prizes are given out to acknowledge and reward their efforts. This program prepares new students for a successful academic journey and facilitates their seamless transition into their new academic environment."
+                },
+                 {
+                    "title":"SOFT SKILL",
+                    "description":"Soft skill training emphasizes the cultivation of personality, attitude, and behavioral attributes vital for students' career development. These abilities are essential for obtaining a suitable job, maintaining it, and advancing in one’s career. Around the world, employers are looking for people with better emotional skills, such as self-management, ability to work under stressful conditions, interpersonal skills as well as proficiency in communication, presenting ideas and negotiation. To achieve these parameters, our students are well trained by soft skill trainers who facilitate their comprehensive professional development with continuous assessment of personality as well as placement"
+                },
+                 {
+                    "title":"ADD-ON COURSES ",
+                    "description":" enhances their technical competence and prepares them for strong career opportunities.Every year, first-year students undergo the Add-on course, which aids in building a solid technical foundation. In addition to providing an introduction to the material that will be covered in more advanced courses and industry requirements, the course aids in the development of problem-solving abilities and safety attitudes. The approach encourages originality by exposing children to practice at an early age, rendering them technically sound from the start. Every year, a workshop for first-year students on electronic devices and their troubleshooting is held. It gives students practice using test equipment to take measurements and interpret those findings, familiarizes them with the use of common electronic components, and teaches them how to identify the reasons behind electronic equipment faults."
+                },
+                 {
+                    "title":"ANNUAL DAY",
+                    "description":"Renowned chief guests who encourage and inspire our students are present as we commemorate Annual Day with great excitement. Students are honoured for their accomplishments in athletics, academics, and other events throughout the event. Participants and sports winners are thanked, and 50% of the prize money is given to individuals who win prizes at outside competitions. Economically weaker students are also given financial aid to finance their studies. Teaching staff members are also recognized for their accomplishments, which include filing patents, publishing journal articles, and achieving high pass percentages on university exams."
+                },
+                 {
+                    "title":"PROJECT CONTESTS",
+                    "description":"First-year students are encouraged to take part in internal and external project contests since it fosters their creative, problem-solving, and cooperation skills. In addition, it gives students a stage on which to present their creative concepts, acquire real-world experience, and get input from professionals, all of which improve their educational process and equip them to face obstacles in the real world."
+                },
+                 {
+                    "title":"MISSION-10X",
+                    "description":"Mission 10X aims to enhance essential Graduate Engineering Attributes, including advanced learning, communication proficiency, and collaboration, to elevate the overall standard of engineering education. A significant number of our faculty members are qualified under Wipro’s Mission 10X programme, which provides them with sophisticated teaching and learning approaches. This project allows instructors to implement novel, interactive teaching methods besides the conventional lecture format. It fosters more robust teacher-student relationships, promoting collaborative learning and a mutual dedication to academic achievement."
+                },
+                 {
+                    "title":"PLACEMENT ACTIVITIES",
+                    "description":"Our institute equips students with the information and abilities needed to succeed in the workplace by offering placement training in aptitude, communication, and skill-track. Their technical proficiency, problem-solving skills, and interpersonal qualities are all improved by this extensive training, which increases their employability and prepares them to match industry demands, ultimately improving their chances of landing top employment."
+                },
+                 {
+                    "title":"LANGUAGE CLUB",
+                    "description":"The Language Club provides a forum for first-year students to enhance their language proficiency, boost their self-confidence when speaking, and cultivate soft skills. Students improve their critical thinking, teamwork, and English language skills through interactive sessions, workshops, and activities, setting them up for success in both the classroom and the workplace."
+                },
+                 {
+                    "title":"INTERNAL TECHNICAL ACTIVITIES",
+                    "description":"To help first-year students develop their technical skills, improve their problem-solving abilities, and foster teamwork and creativity, our institution hosts internal technical events such as paper presentations, technical quizzes, and project exhibitions. The ultimate goal is to prepare them for success in their academic and professional careers."
+                },
+                 {
+                    "title":"PARTICIPATION OF THE STUDENTS",
+                    "description":"Students are encouraged to actively participate in national and international conferences, project expos, symposia activities including paper presentations, technological hackathons, technical and non-technical competitions, and numerous sporting events. Students benefit from this engagement by improving their abilities, showcasing their talents, and gaining more visibility outside of the classroom."
+                }
+            ]
+        },
+        "peo":{
+            "title":"PEO & PO",
+            "subText":"PROGRAMME EDUCATIONAL OBJECTIVES & PROGRAMME OUTCOMES",
+            "description":"The Programme Educational Objectives of the Science and Humanities Department are designed to build strong foundational knowledge, enhance analytical and communication skills, and support engineering education through interdisciplinary learning and societal awareness.",
+            "PEOS":{
+                "title":"PROGRAMME EDUCATIONAL OBJECTIVES [PEOS]",
+                "description":"The educational objectives of UG program in Science and Humanities are:",
+                "list":[
+                    {
+                        "title":"P1: PREPARATION",
+                        "description":"To provide a strong foundation in mathematics, physics, chemistry and basic sciences essential for understanding and solving engineering problems."
+                    },
+                    {
+                        "title":"P2: CORE KNOWLEDGE",
+                        "description":"To impart in-depth knowledge in applied sciences and humanities that support engineering disciplines and technological advancements."
+                    },
+                    {
+                        "title":"P3:  ANALYTICAL AND PROBLEM-SOLVING SKILLS",
+                        "description":"To develop logical thinking, analytical ability and problem-solving skills through scientific principles and quantitative methods."
+                    },
+                    {
+                        "title":"P4: COMMUNICATION AND INTERPERSONAL SKILLS",
+                        "description":"To enhance verbal, written and interpersonal communication skills, enabling students to function effectively in academic and professional environments."
+                    },
+                    {
+                        "title":"P5: ETHICS AND SOCIAL RESPONSIBILITY",
+                        "description":"To inculcate ethical values, social responsibility and humanistic approach, fostering awareness of societal, cultural and environmental issues."
+                    },
+                    {
+                        "title":"P6:  LIFELONG LEARNING",
+                        "description":"To motivate students towards continuous learning, self-development and adaptability to emerging technologies and multidisciplinary challenges."
+                    },
+                    {
+                        "title":"P7:  HOLISTIC AND PERSONAL DEVELOPMENT",
+                        "description":"To promote overall personality development, leadership qualities and emotional intelligence for professional success and societal contribution."
+                    }
+                ]
+            },
+            "POS":{
+                "title":"PROGRAMME OUTCOMES (POS)",
+                "description":"The outcomes of departments are that the students after successful completion of the course will acquire:",
+                "list":[
+                    "Apply knowledge of mathematics, basic sciences and humanities to support engineering education and problem-solving.",
+                    "Develop analytical and logical thinking skills to address scientific and real-world problems.",
+                    "Apply scientific principles and quantitative methods in engineering and interdisciplinary applications.",
+                    "Conduct basic investigations, analyze data and interpret results using scientific reasoning.",
+                    "Use modern computational and analytical tools relevant to science and humanities disciplines.",
+                    "Communicate effectively in written and oral forms with clarity and confidence.",
+                    "Demonstrate understanding of professional ethics, values and social responsibilities.",
+                    "Understand the impact of science and technology on society and the environment.",
+                    "Work effectively as an individual and as a member of multidisciplinary teams.",
+                    "Apply critical thinking and creativity in academic and professional contexts.",
+                    "Demonstrate awareness of global, cultural and societal issues.",
+                    "Apply principles of management, leadership and interpersonal relations.",
+                     "Engage in self-directed and lifelong learning.",
+                      "Adapt to emerging technologies and interdisciplinary knowledge areas.",
+                    "Contribute positively to personal growth, professional development and societal well-being."
+                ]
+            }
+        },
+        "faculty":{
+            "title_cursive":"Faculty",
+            "title_bold":"Details",
+            "faculty_details":[
+                {
+                    "name":"Arumugam, M.Sc., B.Ed., M.Phil",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a1.png"
+                },
+                {
+                    "name":"Arikrishnan, M.Sc., M.Phil., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a2.png"
+                },
+                {
+                    "name":"Padmavathi, M.Sc., B.Ed., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a3.png"
+                },
+                {
+                    "name":"Kalaiyarasi, M.Sc., B.Ed., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a4.png"
+                },
+                {
+                    "name":"Gayathri, M.Sc., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a5.png"
+                },
+                {
+                    "name":"Madhanraj, M.Sc., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a6.png"
+                },
+                {
+                    "name":"Subasri, M.Sc., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a7.png"
+                },
+                 {
+                    "name":"Gowri Shanmugapriya, M.Sc., M.Phil., B.Ed., (Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a8.png"
+                },
+                 {
+                    "name":"Ashok Kumar, M.Sc., B.Ed., M.Phil., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a9.png"
+                },
+                 {
+                    "name":"Anupriya, Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a10.png"
+                },
+                 {
+                    "name":"Vanisri, M.Sc.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a11.png"
+                },
+                 {
+                    "name":"Anjali, Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a12.png"
+                },
+                  {
+                    "name":"Logeshwari, M.Sc., M.Phil.,(Ph.D).",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a13.png"
+                },
+                  {
+                    "name":"Sasirekha, M.A., M.Phil., B.Ed., (Ph.D).",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a14.png"
+                },
+                  {
+                    "name":"Leelavathi, M.A., B.Ed.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a15.png"
+                },
+                  {
+                    "name":"Kirubanithi, M.A., (Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a16.png"
+                },
+                  {
+                    "name":"Shanmugapriya, M.A., M.phil.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a17.png"
+                },
+                  {
+                    "name":"Loganathan, Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"s&h/a18.png"
+                }
+            ]
+        },
+        "achievements":{
+            "title_cursive":"Our",
+            "title_bold":"Achievements",
+            "achievements_details":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ]
+        }
+    }
+}

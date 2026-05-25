@@ -1,0 +1,70 @@
+{
+    "infra":[
+        {
+            "id":1,
+            "title":"Founder Message",
+            "icon":"library.png",
+            "card":{
+                "title":"Founder Message",
+                "subtitle":"Tmt. Vijaya Muthuvannan",
+                "para":"A Philanthropic attempt to contribute significantly for the development of rural economy through engineering education is made by S.P.S. Educational trust by establishing V.R.S. College of Engineering and Technology at Arasur, a rural environment in 1994, and providing facilities and amenities to the students from the inception itself.<br>As an ISO 9001:2008 Recertified NAAC and Reaccredited ISO institution, V.R.S. College of Engineering and Technology provides the right ambience to attain excellence in engineering through appropriate infrastructural facilities, qualified and inspiring faculty, a well-stocked library, Wi-Fi enabled campus, state of-the-art laboratories, innovative and inspiring teaching-learning process and working systems.<br>Our institution provides a stimulating environment for intellectual development by providing dynamic learning opportunities and equipping them with the additional skills, insights, attitudes and practical experiences for free thinking and personal growth that are necessary for the students to take up responsibilities in the society.<br>We always strive hard to nurture our students to attain new and high altitudes in their professional career and lead the life of responsible citizens.",
+                "img":"founder.png"
+            }
+        },
+        {
+            "id":2,
+            "title":"Chairman  Message",
+            "icon":"teacher.png",
+            "card":{
+                "title":"Chairman  Message",
+                "subtitle":"Er. M. Saravanan",
+                "para":"A Philanthropic attempt to contribute significantly for the development of rural economy through engineering education is made by S.P.S. Educational trust by establishing V.R.S. College of Engineering and Technology at Arasur, a rural environment in 1994, and providing facilities and amenities to the students from the inception itself.<br>As an ISO 9001:2008 recertified and NBA & NAAC accredited institution, V.R.S. College of Engineering and Technology provides the right ambience to attain excellence in engineering through appropriate infrastructural facilities, qualified and inspiring faculty, a well-stocked library, Wi-Fi enabled campus, state of-the-art laboratories, innovative and inspiring teaching-learning process and working systems.<br>Our institution provides a stimulating environment for intellectual development by providing dynamic learning opportunities and equipping them with the additional skills, insights, attitudes and practical experiences for free thinking and personal growth that are necessary for the students to take up responsibilities in the society.<br>We always strive hard to nurture our students to attain new and high altitudes in their professional career and lead the life of responsible citizens.",
+                "img":"chairman.png"
+            }
+        },
+        {
+            "id":3,
+            "title":"Principal  Message",
+            "icon":"student.png",
+            "card":{
+                "title":"Principal  Message",
+                "subtitle":"Dr. N. Anbazhaghan, M.E., Ph.D.",
+                "para":"We are committed in taking a philanthropic approach by setting defined objectives to create good technologists from this rural location. We transform the students both personally and professionally to prosper and succeed in this era of technological advancements.<br>We teach the students with very carefully selected, well qualified faculty members having requisite skills and full commitment. The faculty members are consistently trained through various faculty development programmes, especially WIPRO’s Faculty Empowerment Programme to replace the conventional mode of teaching with innovative methods.<br>We are committed in taking a philanthropic approach by setting defined objectives to create good technologists from this rural location. We transform the students both personally and professionally to prosper and succeed in this era of technological advancements.<br>We teach the students with very carefully selected, well qualified faculty members having requisite skills and full commitment. The faculty members are consistently trained through various faculty development programmes, especially WIPRO’s Faculty Empowerment Programme to replace the conventional mode of teaching with innovative methods.",
+                "img":"principal.png"
+            }
+        },
+         {
+            "id":4,
+            "title":"Vice Principal  Message",
+            "icon":"student.png",
+            "card":{
+                "title":"Vice Principal  Message",
+                "subtitle":"Dr. J. Joseph Ignatious, M.E., Ph.D.",
+                "para":"As the Vice Principal, I am honored to be a part of this vibrant academic community that strives for excellence in education and we are intended to have a holistic development of the technological skills of the  students who are from  rural environment. Our mission is to provide a nurturing environment where students are empowered to achieve their highest potential, both academically and personally. We believe that education goes beyond textbooks and classrooms. Through innovative teaching methodologies, practical experiences, and a focus on character development, we prepare our students to face the challenges of the future with confidence and integrity. Our dedicated faculty and staff members work tirelessly to create a supportive atmosphere that brings up creativity, critical thinking, and lifelong learning for our students. I extend my heartfelt gratitude to the parents for their trust in us. Together, we are building a college that not only imparts knowledge but also shapes responsible, compassionate, and future-ready citizens.",
+                "img":"vp.png"
+            }
+        },
+        {
+            "id":5,
+            "title":"Vision Mission",
+            "icon":"rank.png",
+            "card":{
+                "title":"Our Collage",
+                "subtitle":"Vision and Mission",
+                "para":"<p>At our engineering college, we are dedicated to advancing knowledge, fostering innovation, and empowering future engineers to tackle global challenges through education, research, and ethical practice.<br><br><h1>Vision</h1><br>To improve the socio-economic status of the rural poor peasants by providing opportunities to them to acquire engineering and technical skills<br><br><h1>Mission</h1><br>To establish and run a technical institution with a high quality teaching and research in a rural area of poor socio-economic status and hence to make the technical education available to the underprivileged at affordable cost.</p>",
+                "img":"v&m.png"
+            }
+        },
+        {
+            "id":6,
+            "title":"Core Values",
+            "icon":"act.png",
+            "card":{
+                "title":"Core",
+                "subtitle":"Values",
+                "para":"To establish and run a technical institution with a high quality teaching and research in a rural area of poor socio-economic status and hence to make the technical education available to the underprivileged at affordable cost.",
+                "img":"v&m.png"
+            }
+        }
+    ]
+}

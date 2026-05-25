@@ -1,0 +1,262 @@
+{
+    "data":{
+        "hero":{
+            "title_cursive":"Department of",
+            "title_bold":"Mechanical Engineering",
+            "description":"The Mechanical Engineering Department was established in 1994. The department has well-developed infrastructure and fully equipped laboratories that support all its courses with the latest technologies."
+        },
+        "profile":{
+            "title_cursive":"Department",
+            "title_bold":"Profile",
+            "description":"Established in 1994, the Mechanical Engineering Department features robust infrastructure and state-of-the-art laboratories that support all courses with the latest technologies. The department offers advanced internet facilities to enhance academic learning, self-study, and research activities. Its curriculum includes cutting-edge subjects, and over the years, students have been provided greater flexibility in choosing from a diverse range of electives. The department is recognized as a distinguished centre of excellence, where teaching, learning, and research seamlessly blend to deliver high-quality technical education and foster scientific innovation. It has consistently produced numerous University rank holders, including a Gold Medal recipient.",
+            "img":"mech/mech-profile.png"
+        },
+        "hod":[
+            {
+        "img":"img/department/mech/hod-mech.png",
+        "name":"Mr. C. Subramaniyan, M.E., (Ph.D.)",
+        "role":"Head of Department",
+        "contact":"contact@vrscet.com"
+    }
+        ],
+        "facilities":{
+            "title_cursive":"Department",
+            "title_bold":"Facilities",
+            "description": "To gain more practical knowledge and research experience, students are taken to the laboratories regularly. All the labs are well equipped with modern facilities. The major laboratories include Strength of Materials Lab, Fluids Mechanics Lab, Thermal Engineering Lab, Heat Transfer Lab, Manufacturing Technology Lab, Basic Engineering Lab, Dynamics Lab, Mechatronics IoT Lab, and Computer Aided Design and Drafting Lab.",
+            "img":[
+                
+                "mech/lab1.jpg",
+                "mech/lab2.jpg",
+                "mech/lab3.jpeg",
+                "mech/lab4.jpeg",
+                "mech/lab5.jpeg",
+                "mech/lab6.jpeg",
+                "mech/lab7.jpeg",
+                "mech/lab1.jpg"
+
+               
+            ]
+        },
+        "general_content":{
+            "sections":[
+                {
+                    "title":"ABOUT FACULTY",
+                    "description":"The mission of the faculty is to transform t has these kinds of faculties with diverse specialization. They are actively engaged in research and constantly publish papers in International and National Conferences. These faculty members focus in developing their individual skills in various areas as well as guiding the final year students to complete their projects successfully."
+                },
+                {
+                    "title":"DEPARTMENT LIBRARY",
+                    "description":"The Library is the temple of learning. Our department library has a collection of massive books in various specializations of Mechanical engineering. These books are classified and maintained effectively."
+                },
+                {
+                    "title":"COUNSELING",
+                    "description":"Students are given special attention in both attendance and academic performance through assigned class advisors and counsellors. Each student’s progress is recorded individually. Weak students receive special counselling from staff members during university exams. Teachers who achieve good results through their dedicated counselling are rewarded with a cash prize during the annual day."
+                },
+                {
+                    "title":"UNIVERSITY RANKS",
+                    "description":"Our students have shown outstanding academic performance by securing top university ranks. They include:Mr.K.Sathish Kumar(Reg.No.8791090) – 1st rank in 2001, Mr. R. Karthikeyan (Reg. No. 854268) – 4th rank in 1999, Mr. R. Devanathan (Reg. No. 8091327) – 7th rank in 2004 in B.E. Mechanical Engineeringand Mr. M. Gopalakrishnan (Reg. No. 422713430001) – 1st rank and Gold Medal in M.E. Product Design and Development in 2015. Mr.A.Sakthi (Reg. No. 422718114047) – 24th rank in 2022 in B.E. Mechanical Engineering."
+                },
+                {
+                    "title":"ASSOCIATION ACTIVITIES",
+                    "description":"To improve interaction between faculty and students, the department conducts seminars, guest lectures, workshops, paper presentations, Technical Quiz, etc.  These activities give students the chance to meet and learn from experts from both industry and academia."
+                },
+                {
+                    "title":"MEMORANDUM OF UNDERSTANDING (MoU) WITH INDUSTRIES",
+                    "description":"The MoU helps connect our institute with industries and provides students with real-time training to make them industry-ready. Our department has signed MoUs with various companies to offer industrial visits, in-plant training/internship, and placement support for students."
+                },
+                 {
+                    "title":"SOFT SKILL/ADD-ON COURSES",
+                    "description":"Employers today look for emotional skills like self-management, stress handling, teamwork, communication, presentation, and negotiation. To build these skills, our students receive soft-skills training and regular personality assessments. Classroom learning alone is not enough for placements, so students also gain knowledge in their specialized areas. Industry-focused additional courses are provided every year based on current industrial needs. These courses are conducted by MechCI-CADD, Chennai; Sharp Design Technology, Chennai; and CADD Centre, Villupuram."
+                },
+                 {
+                    "title":"IN- PLANT TRAINING",
+                    "description":"We prepare students with both knowledge and soft skills, and also give them industry exposure through in-plant training. Students are guided to attend in-plant training to understand how different industrial processes work. These trainings are fully practical, and students get individual machines to practice on. Industries train them in a way that helps them become ready for top MNCs in India and abroad. Students undergo in-plant training during their semester holidays. Our students have trained in TNSTC Villupuram, Nellikuppam Sugar Mills, Hero Motors, TVS Motors (Chennai), Chennai Shipyard, Goodwin Motors (Chennai), and JBM Pvt. Ltd., Kanchipuram."
+                },
+                 {
+                    "title":"ANNUAL DAY",
+                    "description":"Life becomes meaningful when it is filled with achievements and joy. Every year, our institution celebrates Annual Day during the spring season. Students who perform well in academics and sports are given cash prizes and mementos. Staff members are also honoured for producing excellent results in Anna University exams and for their research contributions."
+                },
+                 {
+                    "title":"PROJECT CONTESTS",
+                    "description":"Knowledge of the latest research is important to develop skilled technical professionals for today’s industry. A project contest gives students a platform to show their talent and innovative ideas in Mechanical Engineering. Our institution conducts a major project contest every year for final-year students to encourage creativity. The best and most innovative projects are rewarded with cash prizes."
+                },
+                 {
+                    "title":"INDUSTRIAL VISIT",
+                    "description":"Students get exposed to the latest industry practices through several industrial visits during their course. Some of the companies visited include Anna Aluminum, Kadavil Electro Mechanical Industries, Targo Cable Company, Jefferson Engineering Industries, Kerala Electrical, Kalva Engineers Pvt. Ltd., Variams Engineering Works, United Cooling Systems, and Modern Industries Pvt. Ltd. in Kerala. They also visited Classic Cooling Towers, Roots Industries, Scan Machineries, Best Engineering, Micro Engineering Works in Coimbatore, and the Ooty Tea Factory."
+                },
+                 {
+                    "title":"PLACEMENT",
+                    "description":"The placement cell provides many opportunities for students to get placed in well-reputed companies. The institution has tie-ups with companies such as Eureka Forbes Chennai), Reliance (Chennai), Shree R.R. Machine Tools, S.H. Electronics (Chennai), Sharp Design Technologies (Chennai), Metal Scope Pvt. Ltd., and SNY Auto Tech Pvt. Ltd, Delphi TVS Pvt Ltd(Chennai), Super Auto Forge(Chennai), GESCO Healthcare Pvt Ltd(Chennai), and  Mitsuba(Chennai). These companies offer placement opportunities for our final-year students."
+                }
+            ]
+        },
+        "peo":{
+            "title":"PEO & PO",
+            "subText":"PROGRAMME EDUCATIONAL OBJECTIVES & PROGRAMME OUTCOMES",
+            "description":"Programme Educational Objective [Major] To develop in-depth technical knowledge and practical skills in the application of broad elements leading to successful engineering design, raising engineering standards, overcoming realistic constraints and a systematic engineering process incorporating industry needs.",
+            "PEOS":{
+                "title":"PROGRAMME EDUCATIONAL OBJECTIVES [PEOS]",
+                "description":"The educational objectives of UG program in Mechanical Engineering are:",
+                "list":[
+                    {
+                        "title":"P1: PREPARATION",
+                        "description":"To provide sound foundation in mathematical, scientific and engineering fundamentals necessary to analyze, formulate and solve engineering problems."
+                    },
+                    {
+                        "title":"P2: CORE COMPETANCE",
+                        "description":"To provide thorough knowledge in Mechanical Engineering subjects including theoretical knowledge and practical training for preparing physical models pertaining to Engineering Mechanics, Thermodynamics, Kinematics of machinery, Fluid Mechanics & Machinery, Heat and Mass Transfer, Thermal Engineering, Dynamics of Machinery, Gas dynamics & Jet Propulsion, Automobile Engineering, Finite Element Analysis, Power Plant Engineering, Mechatronics etc."
+                    },
+                    {
+                        "title":"P3:  DESIGN AND ANALYSIS SKILLS",
+                        "description":"To enable graduates to design, analyze and improve mechanical systems and components by applying appropriate engineering principles, tools and modern technologies."
+                    },
+                    {
+                        "title":"P4: PROFESSIONAL PRACTICE",
+                        "description":"To prepare students for successful professional careers in industries by developing problem-solving ability, communication skills, teamwork and project management skills."
+                    },
+                    {
+                        "title":"P5: ETHICS AND SOCIAL RESPONSIBILITY",
+                        "description":"To inculcate professional ethics, integrity and social responsibility, and to make graduates aware of environmental, safety and societal issues related to mechanical engineering practices."
+                    },
+                    {
+                        "title":"P6:  LIFELONG LEARNING",
+                        "description":"To motivate graduates to pursue higher education, research, entrepreneurship and lifelong learning, enabling them to adapt to rapid technological advancements."
+                    },
+                    {
+                        "title":"P7:  Innovation and Entrepreneurship",
+                        "description":"To encourage graduates to develop innovative thinking and entrepreneurial skills for creating sustainable solutions, startups and contributing to national and global technological development."
+                    }
+                ]
+            },
+            "POS":{
+                "title":"PROGRAMME OUTCOMES (POS)",
+                "description":"The outcomes of departments are that the students after successful completion of the course will acquire:",
+                "list":[
+                    "An ability to apply knowledge of mathematics, science and engineering fundamentals.",
+                    "An ability to identify, formulate and solve engineering problems.",
+                    "An ability to design and develop mechanical systems, components or processes to meet desired needs within realistic constraints.",
+                    "An ability to conduct experiments, analyze and interpret data, and use engineering judgment to draw valid conclusions.",
+                    "An ability to use modern engineering tools, software and equipment necessary for mechanical engineering practice.",
+                    "An ability to apply engineering knowledge to assess societal, health, safety, legal and cultural issues relevant to professional practice.",
+                    "An understanding of the impact of engineering solutions on the environment and the need for sustainable development.",
+                    "An ability to apply professional ethics, integrity and responsibility in engineering practice.",
+                    "An ability to function effectively as an individual and as a member or leader in multidisciplinary teams.",
+                    "An ability to communicate effectively on complex engineering activities with engineers and society at large.",
+                    "An ability to demonstrate knowledge of engineering management and project management principles.",
+                    "An ability to recognize the need for and engage in independent and lifelong learning."
+                ]
+            }
+        },
+        "faculty":{
+            "title_cursive":"Faculty",
+            "title_bold":"Details",
+            "faculty_details":[
+                {
+                    "name":"Anandha Kumar, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/a-mech.png"
+                },
+                {
+                    "name":"Ejamoule, M.Tech.",
+                    "role":"Assistant Professor",
+                    "img":"mech/b-mech.png"
+                },
+                {
+                    "name":"Ilavarasan, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/c-mech.png"
+                },
+                {
+                    "name":"Jayachandran, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/d-mech.png"
+                },
+                {
+                    "name":"Karthick, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/e-mech.png"
+                },
+                {
+                    "name":"Malayalattar, M.Tech.",
+                    "role":"Assistant Professor",
+                    "img":"mech/f-mech.png"
+                },
+                {
+                    "name":"Rajaraman, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/g-mech.png"
+                },
+                 {
+                    "name":"Ramasamy, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/h-mech.png"
+                },
+                 {
+                    "name":"Saravanan, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/i-mech.png"
+                },
+                 {
+                    "name":"Sathesh Kumar, M.Tech., M.B.A., Ph.D.",
+                    "role":"Assistant Professor",
+                    "img":"mech/j-mech.png"
+                },
+                 {
+                    "name":"Sathish Kumar, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"mech/k-mech.png"
+                },
+                 {
+                    "name":"Sivaguru, M.Tech., (Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"mech/l-mech.png"
+                }
+            ]
+        },
+        "achievements":{
+            "title_cursive":"Our",
+            "title_bold":"Achievements",
+            "achievements_details":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                 {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                 {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ]
+        }
+    }
+}

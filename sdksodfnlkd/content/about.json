@@ -1,0 +1,156 @@
+{
+    "about_heading":{
+        "title_cursive": "About",
+        "title_bold": "VRSCET",
+        "description":"V.R.S College of Engineering and Technology was established in the year 1994 under the aegis of S.P.S. Educational trust."
+    },
+    "history":{
+        "year_num_text":"30+",
+        "desc": "Years of history and education",
+        "para":[
+            "Rapid dissemination of scientific principles and its vast exploitation through inventions have triggered tremendous impact on the socio-economic behavior of our country. However, the needs for more resources and their meticulous contributions have become vital to face the confronting socio economic behavior of the country.",
+            "By inculcating the educational and professional experience to the resources through innovative applied research, a well developed economic structure can be established in our country. Keeping this as a mission, V.R.S. College of Engineering and Technology has been established in a rural area and provides intellectual and career oriented professional education through various disciplines.",
+            "V.R.S College of Engineering and Technology was established in the year 1994 under the aegis of S.P.S. Educational trust. The college is functioning with the approval of Government of Tamil Nadu and All India Council for Technical Education and affiliation of Anna University, Chennai. It has been accredited by NAAC, earlier by NBA and Recertified for ISO 9001:2008 by TUV SUD South Asia.",
+            "It has been managed by Board of Governors with PMJF.Ln.Er.M.Saravanan as its Chairperson and Mr.S.R.Ramanathan as Secretary and Correspondent. Mrs.Kalpana Saravanan is Director-Board of Governors."
+        ],
+        "video":"https://www.youtube.com/embed/rZ_auyEhGiY?controls=0"
+    },
+    "infra":{
+        "title_cursive":"Infrastructure",
+        "title_bold":"Facilities",
+        "desc":"A gateway to success, the college is now set on long – range planning to enlarge and enrich its programmes and activities to empower the youth who aspire to become successful engineers, scientists and managers.",
+        "img":"img/about/infra.png",
+        "para":[
+            "A gateway to success, the college is now set on long – range planning to enlarge and enrich its programmes and activities to empower the youth who aspire to become successful engineers, scientists and managers. The college offers UG and PG Programmes. The college has completed 30+ years of dedicated service to the people of Tamil Nadu and other states in the field of Technical Education.",
+            "The College has succeeded in continuous updation of adequate infrastructure facilities in terms of class rooms, laboratories, equipments, workshops, computing facilities, library, sports[both indoor and outdoor], fully equipped hostels with healthy and hygienic mess, transportation, medical facilities, communication, reprographics, treated hygienic water facilities, upgraded generator facilities, sophisticated Wi-Fi internet facilities at 200 Mbps – provided for academic, self learning and research work, guest rooms etc.",
+            "The required specifications of the laboratories and all kinds of infrastructures are being updated continuously. The College has been awarded by Anna University, Chennai, (www.annauniv.edu) with the following marks based on our College infrastructure facilities and staff strength: Civil – 84.5%, CSE-81.3%, EEE-83.1%, ECE-82.7%, Mech-92.0%, IT-79%."
+        ]
+    },
+    "message":[
+        {
+            "id":1,
+            "title":"Founder Chairperson's Message",
+            "icon":"library.png",
+            "card":{
+                "title":"Founder Chairperson's Message",
+                "subtitle":"Tmt. Vijaya Muthuvannan",
+                "para":"A Philanthropic attempt to contribute significantly for the development of rural economy through engineering education is made by S.P.S. Educational trust by establishing V.R.S. College of Engineering and Technology at Arasur, a rural environment in 1994, and providing facilities and amenities to the students from the inception itself.<br>As an ISO 9001:2008 Recertified and NAAC Reaccredited institution, V.R.S. College of Engineering and Technology provides the right ambience to attain excellence in engineering through appropriate infrastructural facilities, qualified and inspiring faculty, a well-stocked library, Wi-Fi enabled campus, state of-the-art laboratories, innovative and inspiring teaching-learning process and working systems.<br>Our institution provides a stimulating environment for intellectual development by providing dynamic learning opportunities and equipping them with the additional skills, insights, attitudes and practical experiences for free thinking and personal growth that are necessary for the students to take up responsibilities in the society.<br>We always strive hard to nurture our students to attain new and high altitudes in their professional career and lead the life of responsible citizens.",
+                "img":"founder.png"
+            }
+        },
+         {
+            "id":7,
+            "title":"Founder Director's Message",
+            "icon":"library.png",
+            "card":{
+                "title":"Founder Director's Message",
+                "subtitle":"N. Muthuvannan",
+                "para":"A Philanthropic attempt to contribute significantly for the development of rural economy through engineering education is made by S.P.S. Educational trust by establishing V.R.S. College of Engineering and Technology at Arasur, a rural environment in 1994, and providing facilities and amenities to the students from the inception itself.<br>As an ISO 9001:2008 Recertified NAAC and Reaccredited ISO institution, V.R.S. College of Engineering and Technology provides the right ambience to attain excellence in engineering through appropriate infrastructural facilities, qualified and inspiring faculty, a well-stocked library, Wi-Fi enabled campus, state of-the-art laboratories, innovative and inspiring teaching-learning process and working systems.<br>Our institution provides a stimulating environment for intellectual development by providing dynamic learning opportunities and equipping them with the additional skills, insights, attitudes and practical experiences for free thinking and personal growth that are necessary for the students to take up responsibilities in the society.<br>We always strive hard to nurture our students to attain new and high altitudes in their professional career and lead the life of responsible citizens.",
+                "img":"director.png"
+            }
+        },
+        {
+            "id":2,
+            "title":"Chairman's  Message",
+            "icon":"teacher.png",
+            "card":{
+                "title":"Chairman's  Message",
+                "subtitle":"Er. M. Saravanan",
+                "para":"A Philanthropic attempt to contribute significantly for the development of rural economy through engineering education is made by S.P.S. Educational trust by establishing V.R.S. College of Engineering and Technology at Arasur, a rural environment in 1994, and providing facilities and amenities to the students from the inception itself.<br>As an ISO 9001:2008 recertified and NBA & NAAC accredited institution, V.R.S. College of Engineering and Technology provides the right ambience to attain excellence in engineering through appropriate infrastructural facilities, qualified and inspiring faculty, a well-stocked library, Wi-Fi enabled campus, state of-the-art laboratories, innovative and inspiring teaching-learning process and working systems.<br>Our institution provides a stimulating environment for intellectual development by providing dynamic learning opportunities and equipping them with the additional skills, insights, attitudes and practical experiences for free thinking and personal growth that are necessary for the students to take up responsibilities in the society.<br>We always strive hard to nurture our students to attain new and high altitudes in their professional career and lead the life of responsible citizens.",
+                "img":"chairman.png"
+            }
+        },
+        {
+            "id":3,
+            "title":"Principal's  Message",
+            "icon":"student.png",
+            "card":{
+                "title":"Principal's  Message",
+                "subtitle":"Dr. N. Anbazhaghan, M.E., Ph.D.",
+                "para":"We are committed in taking a philanthropic approach by setting defined objectives to create good technologists from this rural location. We transform the students both personally and professionally to prosper and succeed in this era of technological advancements.<br>We teach the students with very carefully selected, well qualified faculty members having requisite skills and full commitment. The faculty members are consistently trained through various faculty development programmes, especially WIPRO’s Faculty Empowerment Programme to replace the conventional mode of teaching with innovative methods.<br>We are committed in taking a philanthropic approach by setting defined objectives to create good technologists from this rural location. We transform the students both personally and professionally to prosper and succeed in this era of technological advancements.<br>We teach the students with very carefully selected, well qualified faculty members having requisite skills and full commitment. The faculty members are consistently trained through various faculty development programmes, especially WIPRO’s Faculty Empowerment Programme to replace the conventional mode of teaching with innovative methods.",
+                "img":"principal.png"
+            }
+        },
+        {
+            "id":4,
+            "title":"Vice Principal's  Message",
+            "icon":"student.png",
+            "card":{
+                "title":"Vice Principal's  Message",
+                "subtitle":"Dr. J. Joseph Ignatious, M.E., Ph.D.",
+                "para":" As the Vice Principal, I am honored to be a part of this vibrant academic community that strives for excellence in education and we are intended to have a holistic development of the technological skills of the  students who are from  rural environment.<br> Our mission is to provide a nurturing environment where students are empowered to achieve their highest potential, both academically and personally. We believe that education goes beyond textbooks and classrooms.<br> Through innovative teaching methodologies, practical experiences, and a focus on character development, we prepare our students to face the challenges of the future with confidence and integrity.<br> Our dedicated faculty and staff members work tirelessly to create a supportive atmosphere that brings up creativity, critical thinking, and lifelong learning for our students.<br> I extend my heartfelt gratitude to the parents for their trust in us. Together, we are building a college that not only imparts knowledge but also shapes responsible, compassionate, and future-ready citizens. ",
+                "img":"vp.png"
+            }
+        },
+         {
+            "id":8,
+            "title":"Dean's  Message",
+            "icon":"student.png",
+            "card":{
+                "title":"Dean's  Message",
+                "subtitle":"Dr. G. Perumal, M.E., Ph.D.",
+                "para":" As the Vice Principal, I am honored to be a part of this vibrant academic community that strives for excellence in education and we are intended to have a holistic development of the technological skills of the  students who are from  rural environment.<br> Our mission is to provide a nurturing environment where students are empowered to achieve their highest potential, both academically and personally. We believe that education goes beyond textbooks and classrooms.<br> Through innovative teaching methodologies, practical experiences, and a focus on character development, we prepare our students to face the challenges of the future with confidence and integrity.<br> Our dedicated faculty and staff members work tirelessly to create a supportive atmosphere that brings up creativity, critical thinking, and lifelong learning for our students.<br> I extend my heartfelt gratitude to the parents for their trust in us. Together, we are building a college that not only imparts knowledge but also shapes responsible, compassionate, and future-ready citizens. ",
+                "img":"dean.png"
+            }
+        },
+        {
+            "id":5,
+            "title":"Vision Mission",
+            "icon":"rank.png",
+            "card":{
+                "title":"Our Collage",
+                "subtitle":"Vision and Mission",
+                "para":"<p>At our engineering college, we are dedicated to advancing knowledge, fostering innovation, and empowering future engineers to tackle global challenges through education, research, and ethical practice.<br><br><h1>Vision</h1><br>To improve the socio-economic status of the rural poor peasants by providing opportunities to them to acquire engineering and technical skills<br><br><h1>Mission</h1><br>To establish and run a technical institution with a high quality teaching and research in a rural area of poor socio-economic status and hence to make the technical education available to the underprivileged at affordable cost.</p>",
+                "img":"v&m.png"
+            }
+        },
+        {
+            "id":6,
+            "title":"Core Values",
+            "icon":"act.png",
+            "card":{
+                "title":"Core",
+                "subtitle":"Values",
+                "para":"To establish and run a technical institution with a high quality teaching and research in a rural area of poor socio-economic status and hence to make the technical education available to the underprivileged at affordable cost.",
+                "img":"v&m.png"
+            }
+        }
+    ],
+    "rnd":{
+        "title_cursive":"Research",
+        "title_bold":"& Development Cell",
+        "desc":"The Research and Development Cell of V.R.S. College of Engineering and Technology is established to promote research activities.",
+        "img1":"img/about/rnd-l.png",
+        "img2":"img/about/rnd-r.png",
+        "para":[
+            "The various programs are nurtured through academic research and sponsored research funded by National organizations and industry. ",
+            "The objectives of the R&D are Mobilizing funds from various funding agencies for conducting FDP/Seminar/Workshop etc. Aiming significant number of patents through research in newly emerging areas of engineering including all multidisciplinary fields, Getting funds from well-known funding agencies, each department takes interest in submitting their proposal regularly, Motivating faculties and students to publish their papers in referred journals, Encouraging students to exhibit their projects at leading expo, Signing of MOU with industries and institutes for projects and training, Sponsoring faculty members to attend conferences, seminars, workshop etc.",
+            "Promoting Institute –Industry Instruction, Conducting researches that contribute to the development of human resources who can play a leading and core role in society, Arranging summer and winter training schools for faculties and students, Deputing faculties to institutes as resource person and jury for R & D oriented seminar, conference, workshop and project Expo, Conducting project expo for school students every year, Ensuring quality research through standards",
+            "Funded programmes sponsored by various government organizations such as Tamil Nadu State Council for Science and Technology, CSIR-Council of Scientific and Industrial Research, Department of Atomic Energy, Science City – Ministry of Higher Education etc. are conducted periodically."
+        ]
+    },
+    "alumni":{
+        "title_cursive":"Notable",
+        "title_bold":"Alumni",
+        "desc":"Alumni Association has been formed and it keeps track of past students’ career growth. The Alumni are invited every year to Alumni Meet, Organized during December / January at our College Campus. They have been given facility in the college website to enroll them as member of Alumni Association of our College. Best Alumni awards are being given away to the achievers in the Alumni Meet events. Moreover, the members of Alumni association often visit the institute and share their knowledge and experience with our staff and students. Additional knowledge and skill development activities are being carried out based on their suggestions, given during their visits. Alumni students are invited frequently to share their experience and knowledge with the students which help them to update their skills according the current industry expectations.",
+        "grid":[
+            "img/about/alumni/alumni_1.png",
+            "img/about/alumni/alumni_2.png",
+            "img/about/alumni/alumni_3.png",
+            "img/about/alumni/alumni_4.png",
+            "img/about/alumni/alumni_5.png",
+            "img/about/alumni/alumni_6.png",
+            "img/about/alumni/alumni_7.png",
+            "img/about/alumni/alumni_8.png",
+            "img/about/alumni/alumni_9.png",
+            "img/about/alumni/alumni_10.png",
+            "img/about/alumni/alumni_11.png",
+            "img/about/alumni/alumni_12.png"
+        ]
+    },
+    "social":{
+        "title_cursive":"Social",
+        "title_bold": "Responsibilities",
+        "desc": "Our college is known for its social responsible activities like<br><br>NSS Camps, YRC & RRC Programmes, Anti tobacco awareness programme for public, Road safety week conducted by distributing reflecting stickers, Helping widows by donating sewing machines, Flood and cyclone relief to nearby villages, Continuing Education Programs (CEP) for Police and Revenue officials, Dental and eye check for Government school students, Distributing educational aids to Government school children, conducting TNPSC and TNUSRB Examinations, Safety Awareness Program in association with Initiative Mission(SIM) at Toll gates.<br><br>Known for its excellent infrastructure and facilities for learning, the college has consistently registered impressive academic performance. The above achievements stand as testimony to our efforts and growth."
+    }
+}

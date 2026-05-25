@@ -1,0 +1,14 @@
+{
+    "admission":{
+        "left-banner":"",
+        "coordinators":[
+            {
+                "img":"img/ad.jpeg",
+                "name":"Mr. Bharathiraja, M.E.",
+                "role":"Admission Co-ordinator",
+                "contact":"9943464424"
+            }
+           
+        ]
+    }
+}

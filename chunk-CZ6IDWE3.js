@@ -1,0 +1,1 @@
+import{L as o,Q as n,ec as i}from"./chunk-3RHURGPC.js";var a=class t{constructor(e){this.http=e}getJsonContent(e){let r=`content/${e}`;return this.http.get(r)}static \u0275fac=function(r){return new(r||t)(n(i))};static \u0275prov=o({token:t,factory:t.\u0275fac,providedIn:"root"})};export{a};

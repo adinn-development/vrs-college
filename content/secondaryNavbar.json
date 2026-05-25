@@ -1,0 +1,98 @@
+{
+    "Navbar":{
+        "phone":"04149-298053",
+        "mail":"campus@vrscet.com",
+        "code": "1421",
+      "links": [
+        {
+          "name": "AICTE",
+          "url": "https://www.aicte.gov.in/"
+        },
+        {
+          "name": "NAAC",
+          "url": "/files/NAAC.pdf"
+        },
+        {
+          "name": "R&D",
+          "url": "/files/RND.pdf"
+        },
+         {
+                "name":"EOA",
+                "subNav":[
+                {
+                  "name": "2011-12",
+                  "url": "/files/2011-12.pdf"
+                },
+                {
+                  "name": "2012-13",
+                  "url": "/files/2012-13.pdf"
+                },
+                {
+                  "name": "2013-14",
+                  "url": "/files/2013-14.pdf"
+                },
+                {
+                  "name": "2014-15",
+                  "url": "/files/2014-15.pdf"
+                },
+                {
+                  "name": "2015-16",
+                  "url": "/files/2015-16.pdf"
+                },
+                {
+                  "name": "2016-17",
+                  "url": "/files/2016-17.pdf"
+                },
+                {
+                  "name": "2017-18",
+                  "url": "/files/2017-18.pdf"
+                },
+                {
+                  "name": "2018-19",
+                  "url": "/files/2018-19.pdf"
+                },
+                {
+                  "name": "2019-20",
+                  "url": "/files/2019-20.pdf"
+                },
+                {
+                  "name": "2020-21",
+                  "url": "/files/2020-21.pdf"
+                },
+                {
+                  "name": "2021-22",
+                  "url": "/files/2021-22.pdf"
+                },
+                {
+                  "name": "2022-23",
+                  "url": "/files/2022-23.pdf"
+                },
+                {
+                  "name": "2023-24",
+                  "url": "/files/2020-21.pdf"
+                },
+                {
+                  "name": "2024-25",
+                  "url": "/files/2024-25.pdf"
+                },
+                {
+                  "name": "2025-26",
+                  "url": "/files/2025-26.pdf"
+                }
+                ]
+            },
+        {
+          "name": "About Us",
+          "url": "/about"
+        },
+        {
+          "name": "Admissions",
+          "url": "/admission"
+        },
+        {
+          "name": "Contact Us",
+          "url": "/contact"
+        }
+      ]
+    }
+}

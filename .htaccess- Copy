@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteBase /vrs/
+
+# 1. Admission Sub-App
+RewriteCond %{REQUEST_URI} ^/vrs/admission2026 [NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^admission2026/.*$ admission2026/index.html [L]
+
+RewriteRule ^admission2026$ admission2026/index.html [L]
+
+# 2. Main App
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]

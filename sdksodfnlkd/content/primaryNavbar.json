@@ -1,0 +1,43 @@
+{
+    "Navbar":{
+        "NavLinks":[
+            {
+                "name":"About Us",
+                "subNav":[
+                    {
+                        "name":"Founder Chariperson message",
+                        "url":"/about?id=1#message"
+                    },
+                    {
+                        "name":"Chairman Message",
+                        "url":"/about?id=3#message"
+                    }
+                ]
+            },
+            {
+                "name":"Admission",
+                "subNav":[],
+                "url":"/admission"
+            },
+            {
+                "name":"Placement",
+                "subNav":[],
+                "url":"/placement"
+            },
+            {
+                "name":"Alumni Corner",
+                "subNav":[],
+                "url":"/alumni"
+            },
+            {
+                "name":"Departments",
+                "subNav":[],
+                "url":"/departments"
+            }
+        ],
+        "cta":{
+            "name":"Admission 2026",
+            "url":"/admission"
+        }
+    }
+}

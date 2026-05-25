@@ -1,0 +1,254 @@
+{
+    "data":{
+        "hero":{
+            "title_cursive":"Department of",
+            "title_bold":"Electrical and Electronics Engineering",
+            "description":"The Department of Electrical and Electronics Engineering was started in the year 2000-2001. The department is equipped with excellent computing facilities and has highly qualified faculty, specialized in various domains of Electrical and Electronics Engineering. It is dedicated to producing highly skilled engineers with strong fundamentals in electrical science and advanced expertise in modern technological developments. The department focuses on both theoretical knowledge and practical exposure, equipping students to meet the evolving needs of industries and research sectors."
+        },
+        "profile":{
+            "title_cursive":"Department",
+            "title_bold":"Profile",
+            "description":" The department focuses on both theoretical knowledge and practical exposure, equipping students to meet the evolving needs of industries and research sectors. Post Graduate programme on M.E Embedded System technologies was started in the year 2011-12 with the aim of establishing Research and development Centre in the field of Electrical and Electronics Engineering.",
+            "img":"eee/eee.jpg"
+        },
+        "hod":[
+            {
+        "img":"img/department/eee/a-hod.png",
+        "name":"Mr. V.K. Dinesh Prabu, M.E.",
+        "role":"Head of Department",
+        "contact":"contact@vrscet.com"
+    }
+        ],
+        "facilities":{
+            "title_cursive":"Department",
+            "title_bold":"Facilities",
+            "description": "The Department has well established curriculum laboratories like electrical machines lab, power electronics lab, microprocessor and microcontrollers lab, power system simulation lab, control systems lab, measurements and instruments lab, electric circuits lab, electronics circuits lab, C Programming & Data Structure lab, Embedded system Lab, VLSI Lab, etc. The department is equipped with individual computer lab supported by higher end software like AU Power, MATLAB and many other simulation softwares. In all the laboratories in addition to the experiments prescribed by the Anna University, minimum of two experiments are conducted for coping up with recent developments in the field of Electrical Engineering field.",
+            "img":[
+                "mech/lab1.jpg",
+                "mech/lab2.jpg",
+                "mech/lab3.jpeg",
+                "mech/lab4.jpeg",
+                "mech/lab5.jpeg",
+                "mech/lab6.jpeg",
+                "mech/lab7.jpeg",
+                "mech/lab1.jpg"
+
+            ]
+        },
+        "general_content":{
+            "sections":[
+                {
+                    "title":"ABOUT FACULTY",
+                    "description":"Fully qualified, experienced and full-fledged faculty members are working in the department with a common goal to establish academic excellence. Each faculty keep abreast of their academic discipline through continuing education, research, and/or participation in the activities to strive for improving the effectiveness of their teaching, to take a sympathetic interest in the progress and development of each of their students and to keep accurate records of academic standing of each student in their classes. The Department has professors of diverse disciplines in their PG level. They include power systems engineering, high voltage engineering, drives and control, power electronics and drives, embedded systems etc. The faculty members have contributed for research contribution by the way of publishing books, presenting papers in international and national conferences and publishing research papers in referred journals."
+                },
+                {
+                    "title":"DEPARTMENT LIBRARY",
+                    "description":"The Department Library of Electrical & Electronics Engineering (EEE) serves as a dedicated knowledge hub for students, faculty, and researchers. Designed to support academic excellence and innovation, the library provides access to a rich collection of textbooks, reference materials, project reports, and technical resources related to all domains of Electrical and Electronics Engineering.The department Library has a collection of 250 volumes in different areas like Electromagnetics, Digital Electronics, Power Electronics, Power systems, Communication Engineering, Measurement and Instrumentation, Electrical Machines, Embedded systems, etc."
+                },
+                {
+                    "title":"COUNSELING",
+                    "description":"Our Faculty members are specially trained every year by HELIX COUNSELLING CENTRE, Salem. With this we offer counseling to help students to work through their difficulty to understand them better and to find ways of managing their situation. The students are given special attention on attendance and academic performance by class advisors and class counselors. This can be monitoring by our department staff members by maintaining track records. The progress is being recorded in track records meticulously. Special counseling is given for slow learners at the time of Anna University Examinations by the staff members through telephonic calls. Staff members who are known for their meticulous counseling are awarded with cash prize during annual day celebrations."
+                },
+                {
+                    "title":"UNIVERSITY RANKS",
+                    "description":"The students of EEE Department have proved their potential and secured Anna University ranks. In the recently conducted Anna University Examinations, the following students stood as rank holder.Ms. R. Sharmila (422712431013) 9th rank in April/May 2014Ms. R. Renuga (422712431008) 10th rank in April/May 2014Ms. K. Dharani (422713431002) 15th rank in April/May 2015Ms. M. Sathya (422713431014) 25th rank in April/May 2015."
+                },
+                {
+                    "title":"ASSOCIATION ACTIVITIES",
+                    "description":"The department to enrich the academic, technical, cultural, and professional development of students. These activities provide a platform for students to showcase their talents, enhance leadership qualities, participate in knowledge-building events, and engage with industry experts. Through vibrant association initiatives, students gain exposure beyond the classroom and develop into confident, skilled, and responsible individuals."
+                },
+                {
+                    "title":"MEMORANDUM OF UNDERSTANDING (MoU) WITH INDUSTRIES",
+                    "description":"To proudly announces the signing of a Memorandum of Understanding (MoU) with [Partner Organization/Company Name], marking a significant step toward enhancing industry–academia collaboration. This partnership aims to provide students and faculty with opportunities to gain practical exposure, advanced technical knowledge, and industry-relevant skills. To establish a strong industry institute relationship, the department has signed MoU with Axis global group of companies, Coimbatore, Hytech Goodwill training and testing centre Pvt Ltd, Singapore, Padmavahini Transformers Pvt Ltd and Aveon Info Tech to provide industrial visits, in-plant training and placement assistance to the final year students."
+                },
+                 {
+                    "title":"ADD-ON COURSES",
+                    "description":"To bridge the gap between the current academic curriculum and the industrial needs, the institution offers a wide range of career-oriented courses in various related areas. Add-on courses are being conducted during every semester to the students to enhance their knowledge in expedient and placement activities. Some of the indicative courses for electrical and electronics engineering include industrial robotics programming, MATLAB programming, PLC & SCADA, CATIA, FUSION etc."
+                },
+                {
+                    "title":"SOFT SKILL",
+                    "description":"Soft skills are a crucial part of each person's contribution to the success of any firm in the age of globalization. Businesses that train their employees to use these abilities are often more successful, especially those that interact directly with customers. Because of this, employers are increasingly looking for soft talents in addition to traditional credentials. In order to meet these goals, our students receive excellent instruction from soft skill trainers and ongoing assessment, which will aid in the development of their personalities and placement."
+                },
+                 {
+                    "title":"IN- PLANT TRAINING",
+                    "description":"To  provides students with structured Inplant Training opportunities to gain real-world industrial exposure and understand practical engineering concepts beyond the classroom. This training is an essential part of our academic curriculum, designed to prepare students for their future careers by familiarizing them with industry practices, technologies, and professional work culture."
+                },
+                {
+                    "title":"PURPOSE OF IN- PLANT TRAINING",
+                    "description":"Connect theoretical knowledge with real-time industrial applications. <br>Develop technical competencies and hands-on experience. <br>Understand industrial workflow, safety procedures, and quality standards. <br>Enhance problem-solving, decision-making, and teamwork skills. <br>Build confidence and improve employability for campus placements."
+                },
+                 {
+                    "title":"ANNUAL DAY/SPORTS DAY",
+                    "description":"Annual Day and Sports Day are highlights of our college calendar, celebrated with great enthusiasm every year. These events recognize and honor the achievements of students in academics, sports, and various co-curricular activities. Prizes and certificates are awarded to those who excel in different fields, encouraging them to continue striving for excellence. Along with students, faculty members who have shown exceptional dedication and performance are also appreciated and felicitated during the celebration."
+                },
+                 {
+                    "title":"PROJECT CONTESTS",
+                    "description":"Project Contests constitute a comprehensive experiential-learning framework that seamlessly integrates academic knowledge, technical skill development, interdisciplinary collaboration, and community engagement. To nurture innovation at an advanced level, the institution conducts an Annual Major Project Contest exclusively for final-year students. This initiative provides a platform for students to translate theoretical concepts into impactful technological solutions, demonstrating their capacity for research, engineering design, and creative problem-solving. The event also serves as an outreach activity, inviting students from neighboring schools to participate in the project exposition, thereby promoting scientific curiosity and early engagement with emerging technologies."
+                },
+                 {
+                    "title":"INDUSTRIAL VISIT",
+                    "description":"Practical exposure to the students is necessary for better understanding the theoretical concepts. To add meaning to this, the Department is organizing industrial visits to all second, third and final year students. Some of the industries that are visited by our students during the recent years are listed below: <br>Axis global group of companies Coimbatore, Mighty Coimbatore, Padmavahini Transformers Ltd, Coimbatore, Prakash Switchgears Coimbatore, Pandiyan Industries Coimbatore,  Masco Tea Estate Kerela,  Pentagon Switchgear Private Limited Coimbatore, Aveon infotech, Coimbatore, Tata global beverages, Munnar, Telk company, Kerala, Orion hardware design lab, Coimbatore, HYkon power electronics Ltd, Kerala, Transformer electricals Ltd, Kerala."
+                },
+                 {
+                    "title":"PLACEMENT",
+                    "description":"The range of careers open to the graduates is an ever widening one, with employers looking for capable and well-motivated graduates, who can make an effective contribution to their organization. The training and placement cell in our institution helps all of our students by providing a wide range of opportunities. The institution offers career placements for the students. Our students are placed in Axis Global Automation Group of Companies, Coimbatore, LUCAS TVS Chennai, Delphi TVS Chennai, KIMAL Chennai, Magal Tech Chennai, Profenna Technology Limited, Madurai, Mistuba Chennai, Aveon Info Tech Ltd, Coimbatore, S. H. Electronics, Chennai, Lenovo computers, Pondicherry, Renault Nissan, Chennai and Reliance Group of Companies, Chennai."
+                },
+                 {
+                    "title":"VISION",
+                    "description":"The department, as part of a valuable institution, will be a hub of creating power engineers with world class quality, human values and ethical views."
+                },
+                 {
+                    "title":"MISSION",
+                    "description":"The department, being part of a valuable institution, is committed to produce power engineers with contemporary knowledge and skills needed for fulfilling the growing demand for energy."
+                }
+            ]
+        },
+        "peo":{
+            "title":"PEO & PO",
+            "subText":"PROGRAMME EDUCATIONAL OBJECTIVES & PROGRAMME OUTCOMES",
+            "description":"The Programme Educational Objectives of the Under Graduate Programme in Electrical and Electronics Engineering are designed to prepare graduates for successful professional careers, higher education and effective contribution to industry and society.",
+            "PEOS":{
+                "title":"PROGRAMME EDUCATIONAL OBJECTIVES [PEOS]",
+                "description":"The educational objectives of UG program in Electrical and Electronics Engineering are:",
+                "list":[
+                    {
+                        "title":"P1: PREPARATION",
+                        "description":"To provide a strong foundation in mathematics, basic sciences and electrical engineering fundamentals required to analyze and solve complex electrical and electronics engineering problems."
+                    },
+                    {
+                        "title":"P2: CORE COMPETANCE",
+                        "description":"To impart in-depth knowledge and practical skills in electrical circuits, electrical machines, power systems, power electronics, control systems, measurements and renewable energy systems."
+                    },
+                    {
+                        "title":"P3: DESIGN AND DEVELOPMENT",
+                        "description":"To enable graduates to analyze, design and implement electrical and electronic systems using appropriate engineering principles, tools and modern technologies."
+                    },
+                    {
+                        "title":"P4: PROFESSIONAL PRACTICE",
+                        "description":"To prepare graduates for successful professional careers in electrical, electronics and power industries with strong problem-solving ability, teamwork, communication and project management skills."
+                    },
+                    {
+                        "title":"P5: ETHICS AND SOCIAL RESPONSIBILITY",
+                        "description":"To inculcate professional ethics, integrity and social responsibility, and to understand safety, legal, societal and environmental issues related to electrical engineering practices."
+                    },
+                    {
+                        "title":"P6:  LIFELONG LEARNING",
+                        "description":"To motivate graduates to pursue higher studies, certifications, research and lifelong learning to adapt to rapid technological advancements."
+                    },
+                    {
+                        "title":"P7:  INNOVATION AND ENTREPRENEURSHIP",
+                        "description":"To encourage graduates to develop innovative thinking and entrepreneurial skills for creating sustainable electrical solutions, startups and technological advancements."
+                    }
+                ]
+            },
+            "POS":{
+                "title":"PROGRAMME OUTCOMES (POS)",
+                "description":"The outcomes of departments are that the students after successful completion of the course will acquire:",
+                "list":[
+                    "Apply knowledge of mathematics, science and electrical engineering fundamentals to solve complex engineering problems.",
+                    "Identify, formulate and solve electrical and electronics engineering problems using appropriate methodologies and techniques.",
+                    "Design, develop and evaluate electrical systems, components and processes to meet specified requirements.",
+                    "Conduct investigations of complex problems using research-based knowledge, experimentation and data analysis.",
+                    "Use modern electrical engineering tools, software and equipment effectively with an understanding of their limitations.",
+                    "Apply reasoning to assess societal, health, safety, legal and environmental issues related to electrical engineering practice.",
+                    "Understand the impact of electrical engineering solutions on society and the environment, and the need for sustainable development.",
+                    "Apply professional ethics, integrity and responsibilities in electrical and electronics engineering practice.",
+                    "Function effectively as an individual and as a member or leader of multidisciplinary teams.",
+                    "Communicate effectively with the engineering community and society through reports, documentation and presentations.",
+                    "Demonstrate knowledge of engineering management principles in electrical and power project environments.",
+                    "Apply project management techniques for planning, execution and completion of electrical engineering projects.",
+                     "Engage in independent and lifelong learning to keep pace with technological changes.",
+                      "Adapt to emerging technologies such as smart grids, electric vehicles, renewable energy systems and automation.",
+                    "Contribute to innovation, research and entrepreneurship in the field of electrical and electronics engineering. "
+                ]
+            }
+        },
+        "faculty":{
+            "title_cursive":"Faculty",
+            "title_bold":"Details",
+            "faculty_details":[
+                {
+                    "name":"Mahendiran, M.Tech.",
+                    "role":"Assistant Professor",
+                    "img":"eee/b-eee.png"
+                },
+                {
+                    "name":"Manimaran, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"eee/c-eee.png"
+                },
+                {
+                    "name":"Vimal Prakash, M.E.,(Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"eee/e-eee.png"
+                },
+                {
+                    "name":"Annadurai, M.E.,(Ph.D.)",
+                    "role":"Assistant Professor",
+                    "img":"eee/d-eee.png"
+                },
+                {
+                    "name":"Kannadhasan, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"eee/f-eee.png"
+                },
+                {
+                    "name":"Sridharan,M.E.",
+                    "role":"Assistant Professor",
+                    "img":"eee/h-eee.png"
+                },
+                {
+                    "name":"Suresh, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"eee/g-eee.png"
+                },
+                 {
+                    "name":"Banusri, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"eee/j-eee.png"
+                },
+                 {
+                    "name":"Priyanka,, M.E.",
+                    "role":"Assistant Professor",
+                    "img":"eee/i-eee.png"
+                }
+            ]
+        },
+        "achievements":{
+            "title_cursive":"Our",
+            "title_bold":"Achievements",
+            "achievements_details":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ]
+        }
+    }
+}

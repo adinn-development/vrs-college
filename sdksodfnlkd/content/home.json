@@ -1,0 +1,152 @@
+{
+    "hero":{
+        "headingpart1":"Empowering the",
+        "headingpart2":"Future",
+        "headingpart3":"at VRSCET",
+        "desc":"Unlock your potential with innovative learning, research, and a vibrant campus community for tomorrow’s challenges.",
+        "primarybtn":{
+            "text":"Explore your study",
+            "link":"/departments"
+        },
+        "secondarybtn":{
+            "text":"Admission",
+            "link":"/admission"
+        }
+    },
+    "recruiters":{
+        "title_curs":"Top",
+        "title_regular":"Recruiters",
+        "desc":"Proudly partnered with leading global recruiters.",
+        "count":11
+    },
+    "gold":{
+        "heading":"V.R.S. COLLEGE OF ENGINEERING & TECHNOLOGY,",
+        "curs_text":"Ranked as",
+        "by":"By",
+        "inst":"AICTE -CII SURVEY OF INDUSTRY LINKED TECHNICAL INSTITUTES"
+    },
+    "stats":{
+        "students":{
+            "count":"8000",
+            "bold":"Students cultivating",
+            "text":"diverse academic excellence while shaping their future."
+        },
+        "courses":{
+            "count":"100+",
+            "bold":"Courses designed",
+            "text":"across diverse fields to support academic excellence and personal growth."
+        },
+        "faculty":{
+            "count":"100+",
+            "bold":"Faculty guiding",
+            "text":"young minds toward holistic learning."
+        },
+        "patents":{
+            "count":"180+",
+            "bold":"Patents highlighting",
+            "text":"national and global innovations, driving a wealth of advancements."
+        }
+    },
+    "choose":{
+        "title_curs":"Why",
+        "title_regular":"Choose Us?",
+        "desc":"We blend academic excellence with hands-on industry experience. Empowering students to become future-ready engineers.",
+        "card":[
+            {
+                "title":"Engineering Excellence for Tomorrow",
+                "desc":"Shaping future engineers with innovation, research, and real-world skills.",
+                "img":"img/choose/g1.png"
+            },
+            {
+                "title":"Academic Excellence. Industry Relevance.",
+                "desc":"Where academic excellence meets industry opportunities.",
+                "img":"img/choose/g2.png"
+            },
+            {
+                "title":"Empowering Future Innovators",
+                "desc":"Empowering students through technology, innovation, and global exposure.",
+                "img":"img/choose/g3.png"
+            },
+            {
+                "title":"Building Careers, Shaping Futures",
+                "desc":"A hub for learning, discovery, and career growth",
+                "img":"img/choose/g4.png"
+            }
+        ]
+    },
+    "prog":{
+        "title_curs":"Find",
+        "title_regular":"Your Programme",
+        "desc":"Discover the engineering program that's right for you",
+        "prog_ug":{
+            "title":"UG Programme",
+            "dept":[
+                "B.E. Mechanical Engineering",
+                "B.E. Computer Science Engineering",
+                "B.E. Civil Engineering",
+                "B.E. Electronics And Communication Engineering",
+                "B.E. Electrical And Electronics Engineering",
+                "B.Tech. Information Technology",
+                "B.Tech. Artificial Intelligence And Data Science"
+            ]
+        },
+        "prog_pg":{
+            "title":"PG Programme",
+            "dept":[
+                "ME Embedded System Technologies",
+                 "M.E. Computer Science Engineering"
+            ]
+        }
+    },
+    "alumni":{
+        "title_curs":"Notable",
+        "title_regular":"Alumni",
+        "desc":"Celebrating alumni who inspire with their success.",
+        "cta":{
+            "text":"View All",
+            "link":"/alumni"
+        },
+        "card":[
+            {
+                "img":"img/alumni/card-1.png",
+                "class":"work-tag g",
+                "tag":"Business Leader",
+                "name":"Mr. Deepan Chakkravarthy",
+                "desc":"Author: Generative AI &#64; Business School of AI",
+                "msg":"Mr. GM Deepan Chakkravarthy, an VRSCET B.E(CSE) alumnus, is a chess Grandmaster with a remarkable journey. Winning the Asian Junior Chess Championship at just 15 was his debut triumph. Awarded the Grandmaster title in 2006, he’s been a gold medallist at the 2007 Asian Indoor Games.",
+                "dept":"B.E. (CSE)",
+                "batch":"Year: 2006"
+            },
+            {
+                "img":"img/alumni/card-2.png",
+                "class":"work-tag o",
+                "tag":"Business Leader",
+                "name":"Mr. Deepan Chakkravarthy",
+                "desc":"Author: Generative AI &#64; Business School of AI",
+                "msg":"Mr. GM Deepan Chakkravarthy, an VRSCET B.E(CSE) alumnus, is a chess Grandmaster with a remarkable journey. Winning the Asian Junior Chess Championship at just 15 was his debut triumph. Awarded the Grandmaster title in 2006, he’s been a gold medallist at the 2007 Asian Indoor Games.",
+                "dept":"B.E. (CSE)",
+                "batch":"Year: 2006"
+            },
+            {
+                "img":"img/alumni/card-3.png",
+                "class":"work-tag v",
+                "tag":"Business Leader",
+                "name":"Mr. Deepan Chakkravarthy",
+                "desc":"Author: Generative AI &#64; Business School of AI",
+                "msg":"Mr. GM Deepan Chakkravarthy, an VRSCET B.E(CSE) alumnus, is a chess Grandmaster with a remarkable journey. Winning the Asian Junior Chess Championship at just 15 was his debut triumph. Awarded the Grandmaster title in 2006, he’s been a gold medallist at the 2007 Asian Indoor Games.",
+                "dept":"B.E. (CSE)",
+                "batch":"Year: 2006"
+            },
+            {
+                "img":"img/alumni/card-4.png",
+                "class":"work-tag b",
+                "tag":"Business Leader",
+                "name":"Mr. Deepan Chakkravarthy",
+                "desc":"Author: Generative AI &#64; Business School of AI",
+                "msg":"Mr. GM Deepan Chakkravarthy, an VRSCET B.E(CSE) alumnus, is a chess Grandmaster with a remarkable journey. Winning the Asian Junior Chess Championship at just 15 was his debut triumph. Awarded the Grandmaster title in 2006, he’s been a gold medallist at the 2007 Asian Indoor Games.",
+                "dept":"B.E. (CSE)",
+                "batch":"Year: 2006"
+            }
+        ]
+    }
+}

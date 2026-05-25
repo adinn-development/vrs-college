@@ -1,0 +1,17 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_URI} \.php$ [NC]
+RewriteRule ^ - [L]
+
+# 1. Handle the "Admission" Sub-App
+# If the request starts with /admission2026, look inside the admission folder
+RewriteCond %{REQUEST_URI} ^/admission2026/ [NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^admission/(.*)$ admission/index.html [L]
+
+# 2. Handle the "Main" App
+# For everything else, serve the root index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]

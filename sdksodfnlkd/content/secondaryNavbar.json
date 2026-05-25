@@ -1,0 +1,21 @@
+{
+    "Navbar":{
+        "phone":"04149-298053",
+        "mail":"campus@vrscet.com",
+        "code": "1421",
+      "links": [
+        {
+          "name": "About Us",
+          "url": "/about"
+        },
+        {
+          "name": "Admissions",
+          "url": "/admission"
+        },
+        {
+          "name": "Contact Us",
+          "url": "/contact"
+        }
+      ]
+    }
+}

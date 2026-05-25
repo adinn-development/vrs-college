@@ -1,0 +1,44 @@
+{
+    "Navbar":{
+        "phone":"9443762453",
+        "mail":"campus@vrscet.com",
+        "links":[
+            {
+                "name":"About Us",
+                "url":"/about"
+            },
+            {
+                "name":"Alumni corner",
+                "url":"/alumni"
+            },
+            {
+                "name":"NIRF",
+                "url":"/nirf"
+            },
+            {
+                "name":"IIC",
+                "url":"/iic"
+            },
+            {
+                "name":"AUERC Library",
+                "url":"/auerclibrary"
+            },
+            {
+                "name":"NAAC",
+                "url":"/naac"
+            },
+            {
+                "name":"EOF",
+                "url":"/eof"
+            },
+            {
+                "name":"News Letter",
+                "url":"/newsletter"
+            },
+            {
+                "name":"Contact Us",
+                "url":"/contact"
+            }
+        ]
+    }
+}

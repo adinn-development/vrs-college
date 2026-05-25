@@ -1,0 +1,248 @@
+{
+  "data": {
+    "placement_heading":{
+        "title_cursive": "Placement",
+        "title_bold": "Cell",
+        "description":"Placement cell strives hard with confidence to develop employability skills of the students by all means. It starts to provide soft skill training to students from first year of their course. It helps /guides the students to know their own field of specialization or career domain by conducting interactive career guidance programmes. Further, it organizes add on skill development programmes to improve their knowledge in their respective domains and to transform them as industry ready professionals. It has been providing 24 X 7 online soft skill test facilities to all students, to groom their soft skill capabilities."
+    },
+    "placement_board": {
+      "title_cursive": "Placement",
+      "title_bold": "Details",
+      "placement_details": {
+        "years": ["2023", "2024", "2025"],
+        "2023": [
+                {
+                    "name":"Dr. Dhanapsdfsdfsdsddfsdfal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                }
+            ],
+        "2024": [
+                {
+                    "name":"Dr. dfsdsddfsdfal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                }
+            ],
+        "2025": [
+                {
+                    "name":"Dr. lksjdfsfal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                },
+                {
+                    "name":"Dr. Dhanapal, M.E., Ph.D.",
+                    "role":"Head of Department",
+                    "img":"mech/mech-fac-1.png"
+                }
+            ]
+      }
+    },
+    "placement_coordinator": {
+        "title_cursive": "Placement",
+        "title_bold": "HEADS",
+        "coordinators": [
+            {
+                "name": "Mrs.T.Priyadarsini, M.E., Ph.D.",
+                "edu": " M.E., Ph.D.",
+                "role":"Placement Co-ordinator",
+                "img":"img/placement/priya.png"
+            },
+            {
+                "name": "Mr.John Peter, M.E., Ph.D.",
+                "edu": " M.E., Ph.D.",
+                "role":"Head of Corporate Affairs",
+                "img":"img/placement/john.png"
+            }
+        ]
+    },
+        "achievements":{
+            "title_cursive":"Achievements",
+            "title_bold":"Details",
+            "achievements_details":{
+                "years":["2023","2024","2025"],
+                "2023":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ],
+            "2024":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ],
+            "2025":[
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                },
+                {
+                    "title":"Newsletter",
+                    "file":"mech/mech-newsletter.pdf",
+                    "img":"mech/mech-newsletter-cover.png"
+                }
+            ]
+            }
+        }
+  }
+}
